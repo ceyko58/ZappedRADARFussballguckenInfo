@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T16:21:23.822Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T23:18:01.926Z",
   "source": "https://fussballgucken.info/fussball-heute",
   "languages": [
     "de",
@@ -8,41 +8,81 @@
     "en"
   ],
   "summary": {
-    "de": "22 Übertragungen heute, u.a. US Lecce - Atalanta Bergamo (18:30 Uhr).",
-    "tr": "Bugün 22 yayın, US Lecce - Atalanta Bergamo dahil (18:30).",
-    "en": "22 broadcasts today, including US Lecce - Atalanta Bergamo (18:30)."
+    "de": "26 Übertragungen heute, u.a. FC Seoul - Melbourne City FC (11:00 Uhr).",
+    "tr": "Bugün 26 yayın, FC Seoul - Melbourne City FC dahil (11:00).",
+    "en": "26 broadcasts today, including FC Seoul - Melbourne City FC (11:00)."
   },
   "matches": [
     {
-      "time": "00:15",
-      "competition": "Länderspiel (Frauen)",
+      "time": "11:00",
+      "competition": "AFC Champions League Two",
+      "stage": {
+        "de": "06. Spieltag",
+        "tr": "06. Hafta",
+        "en": "Matchday 06"
+      },
+      "homeTeam": "FC Seoul",
+      "awayTeam": "Melbourne City FC",
+      "channels": [
+        "blue Sport",
+        "blue Sport HD",
+        "Sportdigital Fussball 2",
+        "Sportdigital.de (Livestream)",
+        "blue Sport (Livestream)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-02T11:00:00+01:00"
+    },
+    {
+      "time": "13:00",
+      "competition": "Premjer Liha (Ukraine)",
+      "stage": {
+        "de": "01. Spieltag",
+        "tr": "01. Hafta",
+        "en": "Matchday 01"
+      },
+      "homeTeam": "Dynamo Kiew",
+      "awayTeam": "FC Livyi Bereh",
+      "channels": [
+        "OneFootball",
+        "OneFootball (App)",
+        "OneFootball TV (Amazon FireTV)",
+        "OneFootball TV (Android/Google TV)",
+        "OneFootball TV (Apple TV)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-02T13:00:00+01:00"
+    },
+    {
+      "time": "13:15",
+      "competition": "AFC Champions League Elite",
+      "stage": {
+        "de": "06. Spieltag",
+        "tr": "06. Hafta",
+        "en": "Matchday 06"
+      },
+      "homeTeam": "Port FC",
+      "awayTeam": "Kashima Antlers",
+      "channels": [
+        "Sportdigital1+",
+        "blue Sport",
+        "Sportdigital1+ HD",
+        "blue Sport HD",
+        "Sportdigital1+ (Livestream)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-02T13:15:00+01:00"
+    },
+    {
+      "time": "16:00",
+      "competition": "Türkischer Pokal",
       "stage": {
         "de": "",
         "tr": "",
         "en": ""
       },
-      "homeTeam": "Argentinien ♀",
-      "awayTeam": "Deutschland ♀",
-      "channels": [
-        "ZDF",
-        "ZDF HD",
-        "ZDF-Streaming",
-        "ZDF-Streaming (Android)",
-        "ZDF-Streaming (iOS)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T00:15:00+01:00"
-    },
-    {
-      "time": "00:30",
-      "competition": "Liga Profesional (Argentinien)",
-      "stage": {
-        "de": "Viertelfinale",
-        "tr": "Çeyrek Final",
-        "en": "Quarter-final"
-      },
-      "homeTeam": "Boca Juniors",
-      "awayTeam": "Gimnasia La Plata",
+      "homeTeam": "Kocaelispor",
+      "awayTeam": "Serikspor",
       "channels": [
         "Sportdigital Fussball",
         "Sportdigital Fussball HD",
@@ -51,258 +91,278 @@
         "Sportdigital Fussball (MagentaSport)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-11-30T00:30:00+01:00"
+      "kickoff": "2026-12-02T16:00:00+01:00"
     },
     {
-      "time": "12:00",
-      "competition": "Premjer Liha (Ukraine)",
+      "time": "18:00",
+      "competition": "Regionalliga Nord",
       "stage": {
-        "de": "14. Spieltag",
-        "tr": "14. Hafta",
-        "en": "Matchday 14"
+        "de": "12. Spieltag",
+        "tr": "12. Hafta",
+        "en": "Matchday 12"
       },
-      "homeTeam": "FC Kudrivka",
-      "awayTeam": "Metalist Charkiw",
+      "homeTeam": "Eintracht Norderstedt",
+      "awayTeam": "Bremer SV",
       "channels": [
-        "OneFootball",
-        "OneFootball (App)",
-        "OneFootball TV (Amazon FireTV)",
-        "OneFootball TV (Android/Google TV)",
-        "OneFootball TV (Apple TV)"
+        "Leagues"
       ],
       "isHighlight": false,
-      "kickoff": "2026-11-30T12:00:00+01:00"
+      "kickoff": "2026-12-02T18:00:00+01:00"
     },
     {
-      "time": "13:30",
-      "competition": "U17-WM",
+      "time": "18:00",
+      "competition": "DFB-Pokal",
       "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
+        "de": "Achtelfinale",
+        "tr": "Son 16 Turu",
+        "en": "Round of 16"
       },
-      "homeTeam": "Italien (U17)",
-      "awayTeam": "Tadschikistan (U17)",
+      "homeTeam": "1. FC Kaiserslautern",
+      "awayTeam": "SC Freiburg",
       "channels": [
-        "DAZN",
-        "FIFA+",
-        "DAZN (App)",
-        "DAZN (Amazon)",
-        "DAZN (Android TV)"
+        "Sky Sport 1",
+        "Sky Sport 2",
+        "Sky Sport 4",
+        "Sky Sport Mix",
+        "Sky Sport Top Event"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-02T18:00:00+01:00"
+    },
+    {
+      "time": "18:00",
+      "competition": "DFB-Pokal",
+      "stage": {
+        "de": "Achtelfinale",
+        "tr": "Son 16 Turu",
+        "en": "Round of 16"
+      },
+      "homeTeam": "Bayer Leverkusen",
+      "awayTeam": "RB Leipzig",
+      "channels": [
+        "Sky Sport 1",
+        "Sky Sport 3",
+        "Sky Sport Mix",
+        "Sky Sport News",
+        "Sky Sport Top Event"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-02T18:00:00+01:00"
+    },
+    {
+      "time": "18:30",
+      "competition": "Landespokal Niederrhein",
+      "stage": {
+        "de": "Viertelfinale",
+        "tr": "Çeyrek Final",
+        "en": "Quarter-final"
+      },
+      "homeTeam": "VfB Oldenburg",
+      "awayTeam": "TSV Havelse",
+      "channels": [
+        "Leagues"
       ],
       "isHighlight": false,
-      "kickoff": "2026-11-30T13:30:00+01:00"
+      "kickoff": "2026-12-02T18:30:00+01:00"
     },
     {
-      "time": "13:30",
-      "competition": "U17-WM",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Kroatien (U17)",
-      "awayTeam": "Uruguay (U17)",
-      "channels": [
-        "DAZN",
-        "FIFA+",
-        "DAZN (App)",
-        "DAZN (Amazon)",
-        "DAZN (Android TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T13:30:00+01:00"
-    },
-    {
-      "time": "14:00",
-      "competition": "U17-WM",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Brasilien (U17)",
-      "awayTeam": "Mosambik (U17)",
-      "channels": [
-        "DAZN",
-        "FIFA+",
-        "DAZN (App)",
-        "DAZN (Amazon)",
-        "DAZN (Android TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T14:00:00+01:00"
-    },
-    {
-      "time": "14:30",
-      "competition": "U17-WM",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Belgien (U17)",
-      "awayTeam": "Saudi Arabien (U17)",
-      "channels": [
-        "DAZN",
-        "FIFA+",
-        "DAZN (App)",
-        "DAZN (Amazon)",
-        "DAZN (Android TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T14:30:00+01:00"
-    },
-    {
-      "time": "15:30",
-      "competition": "U17-WM",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Irland (U17)",
-      "awayTeam": "Elfenbeinküste (U17)",
-      "channels": [
-        "DAZN",
-        "FIFA+",
-        "DAZN (App)",
-        "DAZN (Amazon)",
-        "DAZN (Android TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T15:30:00+01:00"
-    },
-    {
-      "time": "16:00",
-      "competition": "U17-WM",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Mexiko (U17)",
-      "awayTeam": "Argentinien (U17)",
-      "channels": [
-        "DAZN",
-        "FIFA+",
-        "DAZN (App)",
-        "DAZN (Amazon)",
-        "DAZN (Android TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T16:00:00+01:00"
-    },
-    {
-      "time": "16:30",
-      "competition": "U17-WM",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Spanien (U17)",
-      "awayTeam": "Usbekistan (U17)",
-      "channels": [
-        "DAZN",
-        "FIFA+",
-        "DAZN (App)",
-        "DAZN (Amazon)",
-        "DAZN (Android TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T16:30:00+01:00"
-    },
-    {
-      "time": "16:30",
-      "competition": "U17-WM",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Chile (U17)",
-      "awayTeam": "Marokko (U17)",
-      "channels": [
-        "DAZN",
-        "FIFA+",
-        "DAZN (App)",
-        "DAZN (Amazon)",
-        "DAZN (Android TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T16:30:00+01:00"
-    },
-    {
-      "time": "17:00",
-      "competition": "Premjer Liha (Ukraine)",
-      "stage": {
-        "de": "14. Spieltag",
-        "tr": "14. Hafta",
-        "en": "Matchday 14"
-      },
-      "homeTeam": "Schachtjor Donezk",
-      "awayTeam": "Bukowina Czernowitz",
-      "channels": [
-        "OneFootball",
-        "OneFootball (App)",
-        "OneFootball TV (Amazon FireTV)",
-        "OneFootball TV (Android/Google TV)",
-        "OneFootball TV (Apple TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T17:00:00+01:00"
-    },
-    {
-      "time": "18:15",
-      "competition": "Länderspiel (U23 Frauen)",
+      "time": "18:30",
+      "competition": "Türkischer Pokal",
       "stage": {
         "de": "",
         "tr": "",
         "en": ""
       },
-      "homeTeam": "Deutschland ♀ (U23)",
-      "awayTeam": "USA ♀ (U23)",
+      "homeTeam": "Amed Sportif Faaliyetler",
+      "awayTeam": "Karsiyaka SK",
       "channels": [
-        "DF1",
-        "DFB.TV (via Sky)",
-        "DF1 HD",
-        "DAZN",
-        "DF1 (Livestream)"
+        "Sportdigital Fussball",
+        "Sportdigital Fussball HD",
+        "Sportdigital.de (Livestream)",
+        "Sportdigital+ (App)",
+        "Sportdigital Fussball (MagentaSport)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-11-30T18:15:00+01:00"
+      "kickoff": "2026-12-02T18:30:00+01:00"
     },
     {
-      "time": "18:30",
-      "competition": "Serie A (Italien)",
+      "time": "19:00",
+      "competition": "Schweizer Cup",
+      "stage": {
+        "de": "Achtelfinale",
+        "tr": "Son 16 Turu",
+        "en": "Round of 16"
+      },
+      "homeTeam": "FC Stade-Lausanne-Ouchy",
+      "awayTeam": "FC Sion",
+      "channels": [
+        "SRF Sport"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-02T19:00:00+01:00"
+    },
+    {
+      "time": "19:00",
+      "competition": "Schweizer Cup",
+      "stage": {
+        "de": "Achtelfinale",
+        "tr": "Son 16 Turu",
+        "en": "Round of 16"
+      },
+      "homeTeam": "Yverdon-Sport FC",
+      "awayTeam": "FC Thun",
+      "channels": [
+        "SRF Sport"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-02T19:00:00+01:00"
+    },
+    {
+      "time": "19:30",
+      "competition": "Schweizer Cup",
+      "stage": {
+        "de": "Achtelfinale",
+        "tr": "Son 16 Turu",
+        "en": "Round of 16"
+      },
+      "homeTeam": "FC Wil",
+      "awayTeam": "FC Luzern",
+      "channels": [
+        "SRF Sport"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-02T19:30:00+01:00"
+    },
+    {
+      "time": "19:30",
+      "competition": "Schweizer Cup",
+      "stage": {
+        "de": "Achtelfinale",
+        "tr": "Son 16 Turu",
+        "en": "Round of 16"
+      },
+      "homeTeam": "FC St. Gallen",
+      "awayTeam": "FC Lugano",
+      "channels": [
+        "RSI LA 2",
+        "SRF info",
+        "RSI LA 2 HD",
+        "SRF info HD",
+        "Play RSI (Livestream)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-02T19:30:00+01:00"
+    },
+    {
+      "time": "20:30",
+      "competition": "Premier League (England)",
       "stage": {
         "de": "13. Spieltag",
         "tr": "13. Hafta",
         "en": "Matchday 13"
       },
-      "homeTeam": "US Lecce",
-      "awayTeam": "Atalanta Bergamo",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Leeds United",
       "channels": [
-        "DAZN 1",
-        "DAZN 1 HD",
-        "DAZN",
-        "DAZN (App)",
-        "DAZN (Amazon)"
+        "Sky Sport 7",
+        "Sky Sport Premier League",
+        "Sky Sport 7 HD",
+        "Sky Sport Premier League HD",
+        "Sky Go"
       ],
       "isHighlight": true,
-      "kickoff": "2026-11-30T18:30:00+01:00"
+      "kickoff": "2026-12-02T20:30:00+01:00"
     },
     {
-      "time": "19:00",
-      "competition": "SuperLiga (Rumänien)",
+      "time": "20:30",
+      "competition": "Premier League (England)",
       "stage": {
-        "de": "17. Spieltag",
-        "tr": "17. Hafta",
-        "en": "Matchday 17"
+        "de": "13. Spieltag",
+        "tr": "13. Hafta",
+        "en": "Matchday 13"
       },
-      "homeTeam": "CS Universitatea Craiova",
-      "awayTeam": "Dynamo Bukarest",
+      "homeTeam": "FC Liverpool",
+      "awayTeam": "AFC Sunderland",
+      "channels": [
+        "Sky Sport 6",
+        "Sky Sport Premier League",
+        "Sky Sport 6 HD",
+        "Sky Sport Premier League HD",
+        "RTL+"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-02T20:30:00+01:00"
+    },
+    {
+      "time": "20:30",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "13. Spieltag",
+        "tr": "13. Hafta",
+        "en": "Matchday 13"
+      },
+      "homeTeam": "Hull City AFC",
+      "awayTeam": "Nottingham Forest",
+      "channels": [
+        "Sky Sport Premier League",
+        "Sky Sport Premier League HD",
+        "Sky Go",
+        "WOW",
+        "WOW (Austria)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-02T20:30:00+01:00"
+    },
+    {
+      "time": "20:30",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "13. Spieltag",
+        "tr": "13. Hafta",
+        "en": "Matchday 13"
+      },
+      "homeTeam": "FC Chelsea",
+      "awayTeam": "Crystal Palace",
+      "channels": [
+        "Sky Sport Premier League",
+        "Sky Sport Premier League HD",
+        "Sky Go",
+        "WOW",
+        "WOW (Austria)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-02T20:30:00+01:00"
+    },
+    {
+      "time": "20:30",
+      "competition": "Schweizer Cup",
+      "stage": {
+        "de": "Achtelfinale",
+        "tr": "Son 16 Turu",
+        "en": "Round of 16"
+      },
+      "homeTeam": "BSC Young Boys",
+      "awayTeam": "FC Basel",
+      "channels": [
+        "SRF zwei",
+        "SRF zwei HD",
+        "Play SRF",
+        "SRF Sport",
+        "Play SRF (App)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-02T20:30:00+01:00"
+    },
+    {
+      "time": "20:45",
+      "competition": "Scottish Premiership",
+      "stage": {
+        "de": "16. Spieltag",
+        "tr": "16. Hafta",
+        "en": "Matchday 16"
+      },
+      "homeTeam": "Dundee FC",
+      "awayTeam": "Celtic Glasgow",
       "channels": [
         "Sportdigital Fussball",
         "blue Sport",
@@ -311,145 +371,143 @@
         "OneFootball"
       ],
       "isHighlight": false,
-      "kickoff": "2026-11-30T19:00:00+01:00"
-    },
-    {
-      "time": "20:30",
-      "competition": "Serie B (Italien)",
-      "stage": {
-        "de": "14. Spieltag",
-        "tr": "14. Hafta",
-        "en": "Matchday 14"
-      },
-      "homeTeam": "US Catanzaro",
-      "awayTeam": "US Avellino 1912",
-      "channels": [
-        "OneFootball",
-        "OneFootball (App)",
-        "OneFootball TV (Amazon FireTV)",
-        "OneFootball TV (Android/Google TV)",
-        "OneFootball TV (Apple TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T20:30:00+01:00"
-    },
-    {
-      "time": "20:30",
-      "competition": "La Liga 2 (Spanien)",
-      "stage": {
-        "de": "16. Spieltag",
-        "tr": "16. Hafta",
-        "en": "Matchday 16"
-      },
-      "homeTeam": "Real Oviedo",
-      "awayTeam": "R.C. Celta de Vigo II",
-      "channels": [
-        "DAZN",
-        "DAZN (App)",
-        "DAZN (Amazon)",
-        "DAZN (Android TV)",
-        "DAZN (Apple TV)"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-11-30T20:30:00+01:00"
+      "kickoff": "2026-12-02T20:45:00+01:00"
     },
     {
       "time": "20:45",
-      "competition": "Serie A (Italien)",
+      "competition": "DFB-Pokal",
+      "stage": {
+        "de": "Achtelfinale",
+        "tr": "Son 16 Turu",
+        "en": "Round of 16"
+      },
+      "homeTeam": "VfL Bochum",
+      "awayTeam": "FC Augsburg",
+      "channels": [
+        "Sky Sport 1",
+        "Sky Sport 3",
+        "Sky Sport 5",
+        "Sky Sport Mix",
+        "Sky Sport Top Event"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-02T20:45:00+01:00"
+    },
+    {
+      "time": "20:45",
+      "competition": "DFB-Pokal",
+      "stage": {
+        "de": "Achtelfinale",
+        "tr": "Son 16 Turu",
+        "en": "Round of 16"
+      },
+      "homeTeam": "Eintracht Frankfurt",
+      "awayTeam": "Borussia Dortmund",
+      "channels": [
+        "Das Erste",
+        "Sky Sport 1",
+        "Sky Sport 2",
+        "Sky Sport Mix",
+        "Sky Sport News"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-02T20:45:00+01:00"
+    },
+    {
+      "time": "21:00",
+      "competition": "Coppa Italia",
+      "stage": {
+        "de": "Achtelfinale",
+        "tr": "Son 16 Turu",
+        "en": "Round of 16"
+      },
+      "homeTeam": "Como 1907",
+      "awayTeam": "US Cremonese",
+      "channels": [
+        "DAZN 2",
+        "Italia 1",
+        "DAZN 2 HD",
+        "Italia 1 HD",
+        "DAZN"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-02T21:00:00+01:00"
+    },
+    {
+      "time": "21:15",
+      "competition": "Premier League (England)",
       "stage": {
         "de": "13. Spieltag",
         "tr": "13. Hafta",
         "en": "Matchday 13"
       },
-      "homeTeam": "Cagliari Calcio",
-      "awayTeam": "AC Mailand",
+      "homeTeam": "Newcastle United",
+      "awayTeam": "Manchester United",
       "channels": [
-        "DAZN 2",
-        "DAZN 2 HD",
-        "DAZN",
-        "DAZN (App)",
-        "DAZN (Amazon)"
+        "Sky Sport 8",
+        "Sky Sport Austria 2",
+        "Sky Sport 8 HD",
+        "Sky Sport Austria 2 HD",
+        "Sky Go"
       ],
       "isHighlight": true,
-      "kickoff": "2026-11-30T20:45:00+01:00"
-    },
-    {
-      "time": "20:45",
-      "competition": "Serie C (Italien)",
-      "stage": {
-        "de": "16. Spieltag",
-        "tr": "16. Hafta",
-        "en": "Matchday 16"
-      },
-      "homeTeam": "AC Reggiana 1919",
-      "awayTeam": "AS Ostia Mare",
-      "channels": [
-        "Rai Sport",
-        "Rai Sport (Livestream)",
-        "RaiPlay (App)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T20:45:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "La Liga (Spanien)",
-      "stage": {
-        "de": "14. Spieltag",
-        "tr": "14. Hafta",
-        "en": "Matchday 14"
-      },
-      "homeTeam": "Espanyol Barcelona",
-      "awayTeam": "FC Getafe",
-      "channels": [
-        "DAZN 1",
-        "DAZN 1 HD",
-        "DAZN",
-        "DAZN (App)",
-        "DAZN (Amazon)"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-11-30T21:00:00+01:00"
+      "kickoff": "2026-12-02T21:15:00+01:00"
     },
     {
       "time": "21:15",
-      "competition": "Liga Portugal",
+      "competition": "Premier League (England)",
       "stage": {
-        "de": "12. Spieltag",
-        "tr": "12. Hafta",
-        "en": "Matchday 12"
+        "de": "13. Spieltag",
+        "tr": "13. Hafta",
+        "en": "Matchday 13"
       },
-      "homeTeam": "Casa Pia AC",
-      "awayTeam": "Sporting Braga",
+      "homeTeam": "Brentford FC",
+      "awayTeam": "FC Arsenal",
       "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "Sportdigital Fussball 2",
-        "Sportdigital.de (Livestream)",
-        "blue Sport (Livestream)"
+        "Sky Sport 9",
+        "Sky Sport 9 HD",
+        "Sky Go",
+        "WOW",
+        "WOW (Austria)"
       ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T21:15:00+01:00"
+      "isHighlight": true,
+      "kickoff": "2026-12-02T21:15:00+01:00"
     },
     {
       "time": "21:15",
-      "competition": "Liga Portugal",
+      "competition": "Premier League (England)",
       "stage": {
-        "de": "12. Spieltag",
-        "tr": "12. Hafta",
-        "en": "Matchday 12"
+        "de": "13. Spieltag",
+        "tr": "13. Hafta",
+        "en": "Matchday 13"
       },
-      "homeTeam": "Benfica Lissabon",
-      "awayTeam": "FC Famalicao",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "FC Everton",
       "channels": [
-        "OneFootball",
-        "Sportdigital.de (Livestream)",
-        "OneFootball (App)",
-        "Sportdigital+ (App)",
-        "OneFootball TV (Amazon FireTV)"
+        "Sky (Schweiz)"
       ],
-      "isHighlight": false,
-      "kickoff": "2026-11-30T21:15:00+01:00"
+      "isHighlight": true,
+      "kickoff": "2026-12-02T21:15:00+01:00"
+    },
+    {
+      "time": "21:15",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "13. Spieltag",
+        "tr": "13. Hafta",
+        "en": "Matchday 13"
+      },
+      "homeTeam": "AFC Bournemouth",
+      "awayTeam": "Brighton and Hove Albion",
+      "channels": [
+        "Sky Sport 10",
+        "Sky Sport 10 HD",
+        "Sky Go",
+        "WOW",
+        "WOW (Austria)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-02T21:15:00+01:00"
     }
   ]
 }
