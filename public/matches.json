@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T20:24:26.301Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T21:32:08.179Z",
   "source": "https://fussballgucken.info/fussball-heute",
   "languages": [
     "de",
@@ -8,483 +8,613 @@
     "en"
   ],
   "summary": {
-    "de": "24 Übertragungen heute, u.a. Trabzonspor Kulübü - FK Jablonec (18:45 Uhr).",
-    "tr": "Bugün 24 yayın, Trabzonspor Kulübü - FK Jablonec dahil (18:45).",
-    "en": "24 broadcasts today, including Trabzonspor Kulübü - FK Jablonec (18:45)."
+    "de": "32 Übertragungen heute, u.a. FC Bayern München ♀ - 1. FC Nürnberg ♀ (18:30 Uhr).",
+    "tr": "Bugün 32 yayın, FC Bayern München ♀ - 1. FC Nürnberg ♀ dahil (18:30).",
+    "en": "32 broadcasts today, including FC Bayern München ♀ - 1. FC Nürnberg ♀ (18:30)."
   },
   "matches": [
     {
-      "time": "18:45",
-      "competition": "UEFA Conference League",
+      "time": "09:40",
+      "competition": "A-League (Australien)",
       "stage": {
-        "de": "05. Spieltag",
-        "tr": "05. Hafta",
-        "en": "Matchday 05"
+        "de": "06. Spieltag",
+        "tr": "06. Hafta",
+        "en": "Matchday 06"
       },
-      "homeTeam": "Trabzonspor Kulübü",
-      "awayTeam": "FK Jablonec",
+      "homeTeam": "Adelaide United",
+      "awayTeam": "Macarthur FC",
       "channels": [
-        "TRT 1",
-        "RTL+",
-        "TRT 1 (Livestream)",
-        "RTL+ (App)",
-        "RTL+ (Amazon)"
+        "Sportdigital Fussball",
+        "blue Sport",
+        "Sportdigital Fussball HD",
+        "blue Sport HD",
+        "Sportdigital.de (Livestream)"
       ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T18:45:00+01:00"
+      "isHighlight": false,
+      "kickoff": "2026-12-11T09:40:00+01:00"
     },
     {
-      "time": "18:45",
-      "competition": "UEFA Conference League",
+      "time": "11:45",
+      "competition": "A-League (Australien)",
       "stage": {
-        "de": "05. Spieltag",
-        "tr": "05. Hafta",
-        "en": "Matchday 05"
+        "de": "06. Spieltag",
+        "tr": "06. Hafta",
+        "en": "Matchday 06"
       },
-      "homeTeam": "SC Freiburg",
-      "awayTeam": "Panathinaikos Athen",
+      "homeTeam": "Perth Glory FC",
+      "awayTeam": "Melbourne City FC",
       "channels": [
-        "Sky Sport 2",
-        "Sky Sport Mix",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 5",
-        "blue Sport"
+        "Sportdigital Fussball",
+        "blue Sport",
+        "Sportdigital Fussball HD",
+        "blue Sport HD",
+        "Sportdigital.de (Livestream)"
       ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T18:45:00+01:00"
+      "isHighlight": false,
+      "kickoff": "2026-12-11T11:45:00+01:00"
     },
     {
-      "time": "18:45",
-      "competition": "UEFA Conference League",
+      "time": "15:50",
+      "competition": "Saudi Professional League",
       "stage": {
-        "de": "05. Spieltag",
-        "tr": "05. Hafta",
-        "en": "Matchday 05"
+        "de": "15. Spieltag",
+        "tr": "15. Hafta",
+        "en": "Matchday 15"
       },
-      "homeTeam": "Riga FC",
-      "awayTeam": "Atalanta Bergamo",
+      "homeTeam": "Al-Kholood",
+      "awayTeam": "Al-Hilal Riad",
+      "channels": [
+        "Sportdigital Fussball",
+        "blue Sport",
+        "Sportdigital Fussball HD",
+        "blue Sport HD",
+        "OneFootball"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T15:50:00+01:00"
+    },
+    {
+      "time": "18:00",
+      "competition": "Regionalliga Nordost",
+      "stage": {
+        "de": "20. Spieltag",
+        "tr": "20. Hafta",
+        "en": "Matchday 20"
+      },
+      "homeTeam": "BFC Dynamo",
+      "awayTeam": "Erzgebirge Aue",
+      "channels": [
+        "Steigerfunk (Erzgebirge Aue)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T18:00:00+01:00"
+    },
+    {
+      "time": "18:30",
+      "competition": "Saudi Professional League",
+      "stage": {
+        "de": "15. Spieltag",
+        "tr": "15. Hafta",
+        "en": "Matchday 15"
+      },
+      "homeTeam": "Al-Ittihad",
+      "awayTeam": "Al-Ahli SFC",
       "channels": [
         "blue Sport",
         "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T18:45:00+01:00"
-    },
-    {
-      "time": "18:45",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "05. Spieltag",
-        "tr": "05. Hafta",
-        "en": "Matchday 05"
-      },
-      "homeTeam": "FC Kopenhagen",
-      "awayTeam": "FC Lugano",
-      "channels": [
-        "RSI LA 2",
-        "RTS 2",
-        "SRF zwei",
-        "blue Sport",
-        "RSI LA 2 HD"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T18:45:00+01:00"
-    },
-    {
-      "time": "18:45",
-      "competition": "UEFA Europa League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Stade Rennes",
-      "awayTeam": "Dinamo Zagreb",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T18:45:00+01:00"
-    },
-    {
-      "time": "18:45",
-      "competition": "UEFA Europa League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "RSC Anderlecht",
-      "awayTeam": "1899 Hoffenheim",
-      "channels": [
-        "Sky Sport 1",
-        "Sky Sport Mix",
-        "Sky Sport Top Event",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 3"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T18:45:00+01:00"
-    },
-    {
-      "time": "18:45",
-      "competition": "UEFA Europa League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Omonia Nikosia",
-      "awayTeam": "Celtic Glasgow",
-      "channels": [
-        "Sky Sport Mix",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 8",
-        "blue Sport",
-        "Sky Sport Mix HD"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T18:45:00+01:00"
-    },
-    {
-      "time": "18:45",
-      "competition": "UEFA Europa League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Olympique Marseille",
-      "awayTeam": "R.C. Celta de Vigo",
-      "channels": [
-        "Sky Sport 3",
-        "Sky Sport Mix",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 4",
-        "blue Sport"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T18:45:00+01:00"
-    },
-    {
-      "time": "18:45",
-      "competition": "UEFA Europa League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Jagiellonia Bialystok",
-      "awayTeam": "Crystal Palace",
-      "channels": [
-        "Sky Sport 4",
-        "Sky Sport Mix",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 6",
-        "blue Sport"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T18:45:00+01:00"
-    },
-    {
-      "time": "18:45",
-      "competition": "UEFA Europa League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Hapoel Beer Sheva FC",
-      "awayTeam": "Juventus Turin",
-      "channels": [
-        "Sky Sport Mix",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 7",
-        "blue Sport",
-        "Sky Sport Mix HD"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T18:45:00+01:00"
-    },
-    {
-      "time": "18:45",
-      "competition": "UEFA Europa League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "FC Ararat-Armenia Erewan",
-      "awayTeam": "NEC Nijmegen",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T18:45:00+01:00"
-    },
-    {
-      "time": "18:45",
-      "competition": "UEFA Europa League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "AZ Alkmaar",
-      "awayTeam": "SK Sturm Graz",
-      "channels": [
-        "CANAL+",
-        "blue Sport",
-        "blue Sport HD",
-        "CANAL+ (Livestream)",
+        "Sportdigital Fussball 2",
+        "Sportdigital.de (Livestream)",
         "blue Sport (Livestream)"
       ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T18:45:00+01:00"
+      "isHighlight": false,
+      "kickoff": "2026-12-11T18:30:00+01:00"
     },
     {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
+      "time": "18:30",
+      "competition": "2. Liga (Österreich)",
       "stage": {
-        "de": "05. Spieltag",
-        "tr": "05. Hafta",
-        "en": "Matchday 05"
+        "de": "16. Spieltag",
+        "tr": "16. Hafta",
+        "en": "Matchday 16"
       },
-      "homeTeam": "FC Thun",
-      "awayTeam": "KAA Gent",
+      "homeTeam": "First Vienna FC 1894",
+      "awayTeam": "SK Rapid Wien II",
       "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport UHD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
+        "LAOLA1 (Livestream)",
+        "OneFootball",
+        "OneFootball (App)",
+        "OneFootball TV (Amazon FireTV)",
+        "OneFootball TV (Android/Google TV)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T18:30:00+01:00"
+    },
+    {
+      "time": "18:30",
+      "competition": "2. Liga (Österreich)",
+      "stage": {
+        "de": "16. Spieltag",
+        "tr": "16. Hafta",
+        "en": "Matchday 16"
+      },
+      "homeTeam": "SKU Amstetten",
+      "awayTeam": "KSV 1919",
+      "channels": [
+        "LAOLA1 (Livestream)",
+        "OneFootball",
+        "OneFootball (App)",
+        "OneFootball TV (Amazon FireTV)",
+        "OneFootball TV (Android/Google TV)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T18:30:00+01:00"
+    },
+    {
+      "time": "18:30",
+      "competition": "2. Liga (Österreich)",
+      "stage": {
+        "de": "16. Spieltag",
+        "tr": "16. Hafta",
+        "en": "Matchday 16"
+      },
+      "homeTeam": "FC Admira Wacker",
+      "awayTeam": "Floridsdorfer AC Wien",
+      "channels": [
+        "LAOLA1 (Livestream)",
+        "OneFootball",
+        "OneFootball (App)",
+        "OneFootball TV (Amazon FireTV)",
+        "OneFootball TV (Android/Google TV)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T18:30:00+01:00"
+    },
+    {
+      "time": "18:30",
+      "competition": "Frauen-Bundesliga",
+      "stage": {
+        "de": "12. Spieltag",
+        "tr": "12. Hafta",
+        "en": "Matchday 12"
+      },
+      "homeTeam": "FC Bayern München ♀",
+      "awayTeam": "1. FC Nürnberg ♀",
+      "channels": [
+        "DAZN 1",
+        "MagentaSport (Sat)",
+        "DAZN 1 HD",
+        "MagentaSport HD",
+        "DAZN"
       ],
       "isHighlight": true,
-      "kickoff": "2026-12-10T21:00:00+01:00"
+      "kickoff": "2026-12-11T18:30:00+01:00"
     },
     {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
+      "time": "18:30",
+      "competition": "2. Bundesliga",
       "stage": {
-        "de": "05. Spieltag",
-        "tr": "05. Hafta",
-        "en": "Matchday 05"
+        "de": "15. Spieltag",
+        "tr": "15. Hafta",
+        "en": "Matchday 15"
       },
-      "homeTeam": "Brighton and Hove Albion",
-      "awayTeam": "AS Monaco",
+      "homeTeam": "1. FC Magdeburg",
+      "awayTeam": "1. FC Nürnberg",
       "channels": [
-        "Sky Sport 2",
-        "Sky Sport Mix",
+        "Sky Sport Bundesliga 2",
+        "Sky Sport Bundesliga 4",
+        "Sky Sport Top Event",
+        "Sky Sport Bundesliga 2 HD",
+        "Sky Sport Bundesliga 4 HD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-11T18:30:00+01:00"
+    },
+    {
+      "time": "18:30",
+      "competition": "2. Bundesliga",
+      "stage": {
+        "de": "15. Spieltag",
+        "tr": "15. Hafta",
+        "en": "Matchday 15"
+      },
+      "homeTeam": "Arminia Bielefeld",
+      "awayTeam": "1. FC Kaiserslautern",
+      "channels": [
+        "Sky Sport Bundesliga 2",
+        "Sky Sport Bundesliga 3",
+        "Sky Sport Top Event",
+        "Sky Sport Bundesliga 2 HD",
+        "Sky Sport Bundesliga 3 HD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-11T18:30:00+01:00"
+    },
+    {
+      "time": "19:00",
+      "competition": "Regionalliga West",
+      "stage": {
+        "de": "20. Spieltag",
+        "tr": "20. Hafta",
+        "en": "Matchday 20"
+      },
+      "homeTeam": "SF Siegen",
+      "awayTeam": "FC Schalke 04 II",
+      "channels": [
+        "Leagues",
+        "fanRADIO SIEGEN"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T19:00:00+01:00"
+    },
+    {
+      "time": "19:00",
+      "competition": "3. Liga",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "FC Viktoria Köln",
+      "awayTeam": "Fortuna Düsseldorf",
+      "channels": [
+        "MagentaSport (Sat)",
+        "MagentaSport HD",
+        "MagentaSport",
+        "OneFootball",
+        "MagentaSport (App)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T19:00:00+01:00"
+    },
+    {
+      "time": "19:00",
+      "competition": "Regionalliga Nordost",
+      "stage": {
+        "de": "20. Spieltag",
+        "tr": "20. Hafta",
+        "en": "Matchday 20"
+      },
+      "homeTeam": "Greifswalder FC",
+      "awayTeam": "Hertha BSC II",
+      "channels": [],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T19:00:00+01:00"
+    },
+    {
+      "time": "19:00",
+      "competition": "Regionalliga Nordost",
+      "stage": {
+        "de": "20. Spieltag",
+        "tr": "20. Hafta",
+        "en": "Matchday 20"
+      },
+      "homeTeam": "1. FC Lok Leipzig",
+      "awayTeam": "BFC Preussen",
+      "channels": [
+        "LOKruf (Lok Leipzig)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T19:00:00+01:00"
+    },
+    {
+      "time": "19:30",
+      "competition": "Bundesliga (Österreich)",
+      "stage": {
+        "de": "16. Spieltag",
+        "tr": "16. Hafta",
+        "en": "Matchday 16"
+      },
+      "homeTeam": "SC Austria Lustenau",
+      "awayTeam": "TSV Hartberg",
+      "channels": [
         "Sky Sport Austria 1",
-        "Sky Sport Austria 5",
-        "blue Sport"
+        "Sky Sport Austria 1 HD",
+        "Sky Go (Austria)",
+        "WOW (Austria)",
+        "Sky Go (Huawei, Austria)"
       ],
       "isHighlight": true,
-      "kickoff": "2026-12-10T21:00:00+01:00"
+      "kickoff": "2026-12-11T19:30:00+01:00"
     },
     {
-      "time": "21:00",
-      "competition": "UEFA Europa League",
+      "time": "19:30",
+      "competition": "Regionalliga Nord",
       "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
+        "de": "20. Spieltag",
+        "tr": "20. Hafta",
+        "en": "Matchday 20"
       },
-      "homeTeam": "Benfica Lissabon",
-      "awayTeam": "Ofi Crete",
+      "homeTeam": "SV Drochtersen/Assel",
+      "awayTeam": "Hamburger SV II",
       "channels": [
-        "Sky Sport Mix",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 8",
-        "blue Sport",
-        "Sky Sport Mix HD"
+        "Leagues"
       ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T21:00:00+01:00"
+      "isHighlight": false,
+      "kickoff": "2026-12-11T19:30:00+01:00"
     },
     {
-      "time": "21:00",
-      "competition": "UEFA Europa League",
+      "time": "19:30",
+      "competition": "Regionalliga West",
       "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
+        "de": "20. Spieltag",
+        "tr": "20. Hafta",
+        "en": "Matchday 20"
       },
-      "homeTeam": "Real Sociedad",
-      "awayTeam": "SC União Torreense",
+      "homeTeam": "Borussia Dortmund II",
+      "awayTeam": "Bergisch Gladbach 09",
+      "channels": [
+        "Leagues"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T19:30:00+01:00"
+    },
+    {
+      "time": "19:30",
+      "competition": "Regionalliga West",
+      "stage": {
+        "de": "20. Spieltag",
+        "tr": "20. Hafta",
+        "en": "Matchday 20"
+      },
+      "homeTeam": "Sportfreunde Lotte",
+      "awayTeam": "Bonner SC",
+      "channels": [
+        "Leagues"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T19:30:00+01:00"
+    },
+    {
+      "time": "19:30",
+      "competition": "Regionalliga Nordost",
+      "stage": {
+        "de": "20. Spieltag",
+        "tr": "20. Hafta",
+        "en": "Matchday 20"
+      },
+      "homeTeam": "FSV Zwickau",
+      "awayTeam": "Chemnitzer FC",
+      "channels": [
+        "Gellert-Welle (Chemnitzer FC)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T19:30:00+01:00"
+    },
+    {
+      "time": "20:00",
+      "competition": "WSL - Women's Super League (England)",
+      "stage": {
+        "de": "12. Spieltag",
+        "tr": "12. Hafta",
+        "en": "Matchday 12"
+      },
+      "homeTeam": "Tottenham Hotspur ♀",
+      "awayTeam": "Charlton Athletic ♀",
+      "channels": [
+        "Sportdigital1+ (Livestream)",
+        "Sportdigital+ (App)",
+        "Sportdigital+ (Smart TV)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T20:00:00+01:00"
+    },
+    {
+      "time": "20:00",
+      "competition": "WSL - Women's Super League (England)",
+      "stage": {
+        "de": "12. Spieltag",
+        "tr": "12. Hafta",
+        "en": "Matchday 12"
+      },
+      "homeTeam": "LFC Everton ♀",
+      "awayTeam": "FC Arsenal WFC ♀",
+      "channels": [
+        "Sportdigital1+",
+        "blue Sport",
+        "Sportdigital1+ HD",
+        "blue Sport HD",
+        "OneFootball"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T20:00:00+01:00"
+    },
+    {
+      "time": "20:15",
+      "competition": "Challenge League (Schweiz)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "FC Stade-Lausanne-Ouchy",
+      "awayTeam": "FC Aarau",
+      "channels": [
+        "blue Sport",
+        "blue Zoom",
+        "blue Sport HD",
+        "blue Zoom HD",
+        "blue Sport (Livestream)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T20:15:00+01:00"
+    },
+    {
+      "time": "20:15",
+      "competition": "Challenge League (Schweiz)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "Étoile Carouge FC",
+      "awayTeam": "FC Stade Nyonnais",
       "channels": [
         "blue Sport",
         "blue Sport HD",
         "blue Sport (Livestream)",
         "Swisscom blue TV App"
       ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T21:00:00+01:00"
+      "isHighlight": false,
+      "kickoff": "2026-12-11T20:15:00+01:00"
     },
     {
-      "time": "21:00",
-      "competition": "UEFA Europa League",
+      "time": "20:30",
+      "competition": "2. Liga (Österreich)",
       "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
+        "de": "16. Spieltag",
+        "tr": "16. Hafta",
+        "en": "Matchday 16"
       },
-      "homeTeam": "Levski Sofia",
-      "awayTeam": "Lillestrøm SK",
+      "homeTeam": "ASK Voitsberg",
+      "awayTeam": "FC Blau Weiss Linz",
       "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
+        "ORF Sport+",
+        "ORF Sport+ HD",
+        "LAOLA1 (Livestream)",
+        "OneFootball",
+        "ORF ON"
       ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T21:00:00+01:00"
+      "isHighlight": false,
+      "kickoff": "2026-12-11T20:30:00+01:00"
     },
     {
-      "time": "21:00",
-      "competition": "UEFA Europa League",
+      "time": "20:30",
+      "competition": "Bundesliga",
       "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
+        "de": "13. Spieltag",
+        "tr": "13. Hafta",
+        "en": "Matchday 13"
       },
-      "homeTeam": "Olympique Lyon",
-      "awayTeam": "Royale Union Saint-Gilloise",
-      "channels": [
-        "Sky Sport 4",
-        "Sky Sport Mix",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 6",
-        "blue Sport"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Europa League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "NK Celje",
-      "awayTeam": "Olympiakos Piräus",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Europa League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Lech Posen",
-      "awayTeam": "Ferencvaros Budapest",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Europa League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "RB Salzburg",
-      "awayTeam": "Sparta Prag",
-      "channels": [
-        "Sky Sport 5",
-        "Sky Sport Mix",
-        "ServusTV (AT)",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 2"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-10T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Europa League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Bayer Leverkusen",
-      "awayTeam": "Besiktas Istanbul",
+      "homeTeam": "Hamburger SV",
+      "awayTeam": "FC Schalke 04",
       "channels": [
         "RTL",
-        "Sky Sport 1",
-        "Sky Sport Mix",
+        "Sky Sport Bundesliga",
+        "Sky Sport Bundesliga 1",
         "Sky Sport Top Event",
-        "Sky Sport Austria 1"
+        "RTL HD"
       ],
       "isHighlight": true,
-      "kickoff": "2026-12-10T21:00:00+01:00"
+      "kickoff": "2026-12-11T20:30:00+01:00"
     },
     {
-      "time": "21:00",
-      "competition": "UEFA Europa League",
+      "time": "20:30",
+      "competition": "Ekstraklasa (Polen)",
       "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
       },
-      "homeTeam": "AFC Bournemouth",
-      "awayTeam": "Viktoria Pilsen",
+      "homeTeam": "Legia Warschau",
+      "awayTeam": "Pogon Szczecin",
       "channels": [
-        "Sky Sport Mix",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 7",
+        "Sportdigital Fussball",
         "blue Sport",
-        "Sky Sport Mix HD"
+        "Sportdigital Fussball HD",
+        "blue Sport HD",
+        "OneFootball"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T20:30:00+01:00"
+    },
+    {
+      "time": "20:45",
+      "competition": "Ligue 1 (Frankreich)",
+      "stage": {
+        "de": "14. Spieltag",
+        "tr": "14. Hafta",
+        "en": "Matchday 14"
+      },
+      "homeTeam": "AJ Auxerre",
+      "awayTeam": "FC Toulouse",
+      "channels": [
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)",
+        "DAZN (Android TV)",
+        "DAZN (Apple TV)"
       ],
       "isHighlight": true,
-      "kickoff": "2026-12-10T21:00:00+01:00"
+      "kickoff": "2026-12-11T20:45:00+01:00"
+    },
+    {
+      "time": "20:45",
+      "competition": "Serie A (Italien)",
+      "stage": {
+        "de": "15. Spieltag",
+        "tr": "15. Hafta",
+        "en": "Matchday 15"
+      },
+      "homeTeam": "Udinese Calcio",
+      "awayTeam": "Frosinone Calcio",
+      "channels": [
+        "DAZN 2",
+        "DAZN 2 HD",
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-11T20:45:00+01:00"
     },
     {
       "time": "21:00",
-      "competition": "UEFA Europa League",
+      "competition": "Première Ligue (Frankreich)",
       "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
+        "de": "11. Spieltag",
+        "tr": "11. Hafta",
+        "en": "Matchday 11"
       },
-      "homeTeam": "AC Mailand",
-      "awayTeam": "AFC Sunderland",
+      "homeTeam": "Paris FC ♀",
+      "awayTeam": "Olympique Marseille ♀",
       "channels": [
-        "Sky Sport 3",
-        "Sky Sport Mix",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 4",
-        "blue Sport"
+        "blue Sport",
+        "blue Sport HD",
+        "blue Sport (Livestream)",
+        "Swisscom blue TV App"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T21:00:00+01:00"
+    },
+    {
+      "time": "21:00",
+      "competition": "La Liga (Spanien)",
+      "stage": {
+        "de": "16. Spieltag",
+        "tr": "16. Hafta",
+        "en": "Matchday 16"
+      },
+      "homeTeam": "Elche C.F.",
+      "awayTeam": "FC Sevilla",
+      "channels": [
+        "DAZN 1",
+        "DAZN 1 HD",
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)"
       ],
       "isHighlight": true,
-      "kickoff": "2026-12-10T21:00:00+01:00"
+      "kickoff": "2026-12-11T21:00:00+01:00"
+    },
+    {
+      "time": "21:00",
+      "competition": "EFL Championship (England)",
+      "stage": {
+        "de": "21. Spieltag",
+        "tr": "21. Hafta",
+        "en": "Matchday 21"
+      },
+      "homeTeam": "Bolton Wanderers",
+      "awayTeam": "Wrexham A.F.C.",
+      "channels": [
+        "Sky Sport Premier League",
+        "Sky Sport Premier League HD",
+        "Sky Go",
+        "WOW",
+        "Sky Go (Huawei)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-11T21:00:00+01:00"
     }
   ]
 }
