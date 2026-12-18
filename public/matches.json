@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T11:19:27.224Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T10:51:48.270Z",
   "source": "https://fussballgucken.info/fussball-heute",
   "languages": [
     "de",
@@ -8,81 +8,475 @@
     "en"
   ],
   "summary": {
-    "de": "24 Übertragungen heute, u.a. CS Universitatea Craiova - FC Kopenhagen (21:00 Uhr).",
-    "tr": "Bugün 24 yayın, CS Universitatea Craiova - FC Kopenhagen dahil (21:00).",
-    "en": "24 broadcasts today, including CS Universitatea Craiova - FC Kopenhagen (21:00)."
+    "de": "24 Übertragungen heute, u.a. MAS Fes - Horoya AC (17:00 Uhr).",
+    "tr": "Bugün 24 yayın, MAS Fes - Horoya AC dahil (17:00).",
+    "en": "24 broadcasts today, including MAS Fes - Horoya AC (17:00)."
   },
   "matches": [
     {
-      "time": "15:45",
-      "competition": "Saudi Professional League",
+      "time": "09:40",
+      "competition": "A-League (Australien)",
       "stage": {
-        "de": "16. Spieltag",
-        "tr": "16. Hafta",
-        "en": "Matchday 16"
+        "de": "09. Spieltag",
+        "tr": "09. Hafta",
+        "en": "Matchday 09"
       },
-      "homeTeam": "Al-Riyadh SC",
-      "awayTeam": "Al-Ittihad",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "Sportdigital.de (Livestream)",
-        "blue Sport (Livestream)",
-        "Sportdigital+ (App)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-17T15:45:00+01:00"
-    },
-    {
-      "time": "17:00",
-      "competition": "Saudi Professional League",
-      "stage": {
-        "de": "16. Spieltag",
-        "tr": "16. Hafta",
-        "en": "Matchday 16"
-      },
-      "homeTeam": "Al-Hilal Riad",
-      "awayTeam": "Abha Club",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "Sportdigital Fussball 2",
-        "Sportdigital.de (Livestream)",
-        "blue Sport (Livestream)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-17T17:00:00+01:00"
-    },
-    {
-      "time": "20:00",
-      "competition": "Ekstraklasa (Polen)",
-      "stage": {
-        "de": "04. Spieltag",
-        "tr": "04. Hafta",
-        "en": "Matchday 04"
-      },
-      "homeTeam": "Wisla Plock",
-      "awayTeam": "Lech Posen",
+      "homeTeam": "Sydney FC",
+      "awayTeam": "Perth Glory FC",
       "channels": [
         "Sportdigital Fussball",
         "blue Sport",
         "Sportdigital Fussball HD",
         "blue Sport HD",
-        "OneFootball"
+        "Sportdigital.de (Livestream)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-17T20:00:00+01:00"
+      "kickoff": "2026-12-18T09:40:00+01:00"
+    },
+    {
+      "time": "17:00",
+      "competition": "CAF Champions League",
+      "stage": {
+        "de": "Gruppenphase",
+        "tr": "Grupnphase",
+        "en": "Groupnphase"
+      },
+      "homeTeam": "MAS Fes",
+      "awayTeam": "Horoya AC",
+      "channels": [
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)",
+        "DAZN (Android TV)",
+        "DAZN (Apple TV)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-18T17:00:00+01:00"
+    },
+    {
+      "time": "17:00",
+      "competition": "CAF Champions League",
+      "stage": {
+        "de": "Gruppenphase",
+        "tr": "Grupnphase",
+        "en": "Groupnphase"
+      },
+      "homeTeam": "Espérance Tunis",
+      "awayTeam": "Petro Atlético de Luanda",
+      "channels": [
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)",
+        "DAZN (Android TV)",
+        "DAZN (Apple TV)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-18T17:00:00+01:00"
+    },
+    {
+      "time": "17:00",
+      "competition": "CAF Champions League",
+      "stage": {
+        "de": "Gruppenphase",
+        "tr": "Grupnphase",
+        "en": "Groupnphase"
+      },
+      "homeTeam": "Pyramids FC",
+      "awayTeam": "Al-Hilal Khartum",
+      "channels": [
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)",
+        "DAZN (Android TV)",
+        "DAZN (Apple TV)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-18T17:00:00+01:00"
+    },
+    {
+      "time": "17:00",
+      "competition": "CAF Champions League",
+      "stage": {
+        "de": "Gruppenphase",
+        "tr": "Grupnphase",
+        "en": "Groupnphase"
+      },
+      "homeTeam": "Club Africain",
+      "awayTeam": "MC Alger",
+      "channels": [
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)",
+        "DAZN (Android TV)",
+        "DAZN (Apple TV)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-18T17:00:00+01:00"
+    },
+    {
+      "time": "18:00",
+      "competition": "Coupe de France",
+      "stage": {
+        "de": "",
+        "tr": "",
+        "en": ""
+      },
+      "homeTeam": "O.G.C. Nizza",
+      "awayTeam": "FC Toulouse",
+      "channels": [
+        "Sportdigital Fussball",
+        "Sportdigital Fussball HD",
+        "Sportdigital.de (Livestream)",
+        "Sportdigital+ (App)",
+        "Sportdigital Fussball (MagentaSport)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-18T18:00:00+01:00"
+    },
+    {
+      "time": "18:30",
+      "competition": "Serie A (Italien)",
+      "stage": {
+        "de": "16. Spieltag",
+        "tr": "16. Hafta",
+        "en": "Matchday 16"
+      },
+      "homeTeam": "Frosinone Calcio",
+      "awayTeam": "Lazio Rom",
+      "channels": [
+        "DAZN 1",
+        "DAZN 1 HD",
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-18T18:30:00+01:00"
+    },
+    {
+      "time": "18:30",
+      "competition": "Frauen-Bundesliga",
+      "stage": {
+        "de": "13. Spieltag",
+        "tr": "13. Hafta",
+        "en": "Matchday 13"
+      },
+      "homeTeam": "Eintracht Frankfurt ♀",
+      "awayTeam": "SC Freiburg ♀",
+      "channels": [
+        "DAZN 2",
+        "MagentaSport (Sat)",
+        "DAZN 2 HD",
+        "MagentaSport HD",
+        "DAZN"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-18T18:30:00+01:00"
+    },
+    {
+      "time": "18:30",
+      "competition": "2. Bundesliga",
+      "stage": {
+        "de": "16. Spieltag",
+        "tr": "16. Hafta",
+        "en": "Matchday 16"
+      },
+      "homeTeam": "Energie Cottbus",
+      "awayTeam": "Holstein Kiel",
+      "channels": [
+        "Sky Sport Bundesliga 2",
+        "Sky Sport Bundesliga 4",
+        "Sky Sport Top Event",
+        "Sky Sport Bundesliga 2 HD",
+        "Sky Sport Bundesliga 4 HD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-18T18:30:00+01:00"
+    },
+    {
+      "time": "18:30",
+      "competition": "2. Bundesliga",
+      "stage": {
+        "de": "16. Spieltag",
+        "tr": "16. Hafta",
+        "en": "Matchday 16"
+      },
+      "homeTeam": "1. FC Nürnberg",
+      "awayTeam": "VfL Osnabrück",
+      "channels": [
+        "Sky Sport Bundesliga 2",
+        "Sky Sport Bundesliga 3",
+        "Sky Sport Top Event",
+        "Sky Sport Bundesliga 2 HD",
+        "Sky Sport Bundesliga 3 HD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-18T18:30:00+01:00"
+    },
+    {
+      "time": "19:00",
+      "competition": "3. Liga",
+      "stage": {
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
+      },
+      "homeTeam": "FC Viktoria Köln",
+      "awayTeam": "Waldhof Mannheim",
+      "channels": [
+        "MagentaSport (Sat)",
+        "MagentaSport HD",
+        "MagentaSport",
+        "OneFootball",
+        "MagentaSport (App)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-18T19:00:00+01:00"
+    },
+    {
+      "time": "19:00",
+      "competition": "SuperLiga (Rumänien)",
+      "stage": {
+        "de": "20. Spieltag",
+        "tr": "20. Hafta",
+        "en": "Matchday 20"
+      },
+      "homeTeam": "CFR Cluj",
+      "awayTeam": "Corvinul Hunedoara",
+      "channels": [
+        "Sportdigital Fussball",
+        "Sportdigital Fussball HD",
+        "Sportdigital.de (Livestream)",
+        "Sportdigital+ (App)",
+        "Sportdigital Fussball (MagentaSport)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-18T19:00:00+01:00"
+    },
+    {
+      "time": "19:30",
+      "competition": "Challenge League (Schweiz)",
+      "stage": {
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
+      },
+      "homeTeam": "FC Wil",
+      "awayTeam": "FC Stade-Lausanne-Ouchy",
+      "channels": [
+        "blue Sport",
+        "blue Sport HD",
+        "blue Sport (Livestream)",
+        "Swisscom blue TV App"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-18T19:30:00+01:00"
+    },
+    {
+      "time": "19:30",
+      "competition": "Challenge League (Schweiz)",
+      "stage": {
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
+      },
+      "homeTeam": "FC Stade Nyonnais",
+      "awayTeam": "Yverdon-Sport FC",
+      "channels": [
+        "blue Sport",
+        "blue Sport HD",
+        "blue Sport (Livestream)",
+        "Swisscom blue TV App"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-18T19:30:00+01:00"
+    },
+    {
+      "time": "19:30",
+      "competition": "Challenge League (Schweiz)",
+      "stage": {
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
+      },
+      "homeTeam": "FC Rapperswil-Jona",
+      "awayTeam": "Étoile Carouge FC",
+      "channels": [
+        "blue Sport",
+        "blue Sport HD",
+        "blue Sport (Livestream)",
+        "Swisscom blue TV App"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-18T19:30:00+01:00"
+    },
+    {
+      "time": "20:15",
+      "competition": "Challenge League (Schweiz)",
+      "stage": {
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
+      },
+      "homeTeam": "FC Aarau",
+      "awayTeam": "FC Winterthur",
+      "channels": [
+        "blue Sport",
+        "blue Zoom",
+        "blue Sport HD",
+        "blue Zoom HD",
+        "blue Sport (Livestream)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-18T20:15:00+01:00"
+    },
+    {
+      "time": "20:30",
+      "competition": "Serie B (Italien)",
+      "stage": {
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
+      },
+      "homeTeam": "Hellas Verona",
+      "awayTeam": "US Cremonese",
+      "channels": [
+        "OneFootball",
+        "OneFootball (App)",
+        "OneFootball TV (Amazon FireTV)",
+        "OneFootball TV (Android/Google TV)",
+        "OneFootball TV (Apple TV)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-18T20:30:00+01:00"
+    },
+    {
+      "time": "20:30",
+      "competition": "Bundesliga",
+      "stage": {
+        "de": "14. Spieltag",
+        "tr": "14. Hafta",
+        "en": "Matchday 14"
+      },
+      "homeTeam": "FC Bayern München",
+      "awayTeam": "SV Werder Bremen",
+      "channels": [
+        "SAT.1",
+        "Sky Sport Bundesliga",
+        "Sky Sport Bundesliga 1",
+        "Sky Sport Top Event",
+        "SAT.1 HD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-18T20:30:00+01:00"
+    },
+    {
+      "time": "20:30",
+      "competition": "Serie C (Italien)",
+      "stage": {
+        "de": "19. Spieltag",
+        "tr": "19. Hafta",
+        "en": "Matchday 19"
+      },
+      "homeTeam": "Scafatese Calcio",
+      "awayTeam": "Savoia 1908",
+      "channels": [
+        "Rai Sport",
+        "Rai Sport (Livestream)",
+        "RaiPlay (App)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-18T20:30:00+01:00"
+    },
+    {
+      "time": "20:45",
+      "competition": "Serie A (Italien)",
+      "stage": {
+        "de": "16. Spieltag",
+        "tr": "16. Hafta",
+        "en": "Matchday 16"
+      },
+      "homeTeam": "US Lecce",
+      "awayTeam": "Inter Mailand",
+      "channels": [
+        "DAZN 1",
+        "DAZN 1 HD",
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-18T20:45:00+01:00"
+    },
+    {
+      "time": "20:45",
+      "competition": "Coupe de France",
+      "stage": {
+        "de": "",
+        "tr": "",
+        "en": ""
+      },
+      "homeTeam": "Stade Bordelais",
+      "awayTeam": "FC Lorient",
+      "channels": [
+        "Sportdigital1+",
+        "Sportdigital1+ HD",
+        "Sportdigital1+ (Livestream)",
+        "Sportdigital+ (App)",
+        "Sportdigital1+ HD (MagentaTV)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-18T20:45:00+01:00"
+    },
+    {
+      "time": "20:45",
+      "competition": "Coupe de France",
+      "stage": {
+        "de": "",
+        "tr": "",
+        "en": ""
+      },
+      "homeTeam": "US Oberlauterbach-Eberbach",
+      "awayTeam": "Racing Straßburg",
+      "channels": [
+        "Sportdigital Fussball",
+        "Sportdigital Fussball HD",
+        "Sportdigital.de (Livestream)",
+        "Sportdigital+ (App)",
+        "Sportdigital Fussball (MagentaSport)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-18T20:45:00+01:00"
     },
     {
       "time": "21:00",
-      "competition": "Carabao Cup (England)",
+      "competition": "Première Ligue (Frankreich)",
       "stage": {
-        "de": "Viertelfinale",
-        "tr": "Çeyrek Final",
-        "en": "Quarter-final"
+        "de": "12. Spieltag",
+        "tr": "12. Hafta",
+        "en": "Matchday 12"
       },
-      "homeTeam": "Fleetwood Town FC",
-      "awayTeam": "FC Everton",
+      "homeTeam": "Olympique Marseille ♀",
+      "awayTeam": "HSC Montpellier ♀",
+      "channels": [
+        "blue Sport",
+        "blue Sport HD",
+        "blue Sport (Livestream)",
+        "Swisscom blue TV App"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-18T21:00:00+01:00"
+    },
+    {
+      "time": "21:00",
+      "competition": "EFL Championship (England)",
+      "stage": {
+        "de": "22. Spieltag",
+        "tr": "22. Hafta",
+        "en": "Matchday 22"
+      },
+      "homeTeam": "West Bromwich Albion",
+      "awayTeam": "Sheffield United",
       "channels": [
         "Sky Sport Premier League",
         "Sky Sport Premier League HD",
@@ -91,398 +485,7 @@
         "Sky Go (Huawei)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "Copa del Rey (Spanien)",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Real Avila",
-      "awayTeam": "Real Madrid",
-      "channels": [
-        "DAZN 1",
-        "DAZN 1 HD",
-        "DAZN",
-        "DAZN (App)",
-        "DAZN (Amazon)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "Copa del Rey (Spanien)",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "FC Granada",
-      "awayTeam": "Athletic Bilbao",
-      "channels": [
-        "DAZN",
-        "DAZN (App)",
-        "DAZN (Amazon)",
-        "DAZN (Android TV)",
-        "DAZN (Apple TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "CS Universitatea Craiova",
-      "awayTeam": "FC Kopenhagen",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Sporting Braga",
-      "awayTeam": "Egnatia Rrogozhine",
-      "channels": [
-        "Sky Sport Mix",
-        "Sky Sport Top Event",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 8",
-        "blue Sport"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "ZSKA Sofia",
-      "awayTeam": "FC Thun",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport UHD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Panathinaikos Athen",
-      "awayTeam": "Brighton and Hove Albion",
-      "channels": [
-        "CANAL+",
-        "blue Sport",
-        "blue Sport HD",
-        "CANAL+ (Livestream)",
-        "blue Sport (Livestream)"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Pafos FC",
-      "awayTeam": "Heart of Midlothian FC",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "KAA Gent",
-      "awayTeam": "SK Brann Bergen",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Inter Escaldes",
-      "awayTeam": "AGF Aarhus",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "FK Kauno Zalgiris",
-      "awayTeam": "SC Freiburg",
-      "channels": [
-        "RTL",
-        "Sky Sport 1",
-        "Sky Sport Mix",
-        "Sky Sport Top Event",
-        "Sky Sport Austria 1"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "FK Jablonec",
-      "awayTeam": "Saburtalo Tiflis",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Roter Stern Belgrad",
-      "awayTeam": "Trabzonspor Kulübü",
-      "channels": [
-        "Sky Sport 5",
-        "Sky Sport Mix",
-        "Sky Sport Top Event",
-        "ServusTV (AT)",
-        "Sky Sport Austria 1"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "FK Borac Banja Luka",
-      "awayTeam": "Riga FC",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "FC Twente Enschede",
-      "awayTeam": "FK Qairat Almaty",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "FC Nordsjaelland",
-      "awayTeam": "Kuopion PS",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "FC Midtjylland",
-      "awayTeam": "Hajduk Split",
-      "channels": [
-        "blue Sport",
-        "blue Sport HD",
-        "blue Sport (Livestream)",
-        "Swisscom blue TV App"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "FC Lugano",
-      "awayTeam": "VV St. Truiden",
-      "channels": [
-        "Sky Sport Mix",
-        "Sky Sport Top Event",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 7",
-        "RSI LA 2"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Atalanta Bergamo",
-      "awayTeam": "Mjällby AIF",
-      "channels": [
-        "Sky Sport 3",
-        "Sky Sport Mix",
-        "Sky Sport Top Event",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 4"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "AS Monaco",
-      "awayTeam": "Lincoln Red Imps FC",
-      "channels": [
-        "Sky Sport 4",
-        "Sky Sport Mix",
-        "Sky Sport Top Event",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 5"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "UEFA Conference League",
-      "stage": {
-        "de": "06. Spieltag",
-        "tr": "06. Hafta",
-        "en": "Matchday 06"
-      },
-      "homeTeam": "Ajax Amsterdam",
-      "awayTeam": "FC Getafe",
-      "channels": [
-        "Sky Sport 2",
-        "Sky Sport Mix",
-        "Sky Sport Top Event",
-        "Sky Sport Austria 1",
-        "Sky Sport Austria 3"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-17T21:00:00+01:00"
+      "kickoff": "2026-12-18T21:00:00+01:00"
     }
   ]
 }
