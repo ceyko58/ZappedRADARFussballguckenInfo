@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T12:16:45.828Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T11:54:45.265Z",
   "source": "https://fussballgucken.info/fussball-heute",
   "languages": [
     "de",
@@ -8,21 +8,21 @@
     "en"
   ],
   "summary": {
-    "de": "8 Übertragungen heute, u.a. Konyaspor - Ümraniyespor (12:30 Uhr).",
-    "tr": "Bugün 8 yayın, Konyaspor - Ümraniyespor dahil (12:30).",
-    "en": "8 broadcasts today, including Konyaspor - Ümraniyespor (12:30)."
+    "de": "7 Übertragungen heute, u.a. Bandirmaspor - Gençlerbirliği Ankara (11:00 Uhr).",
+    "tr": "Bugün 7 yayın, Bandirmaspor - Gençlerbirliği Ankara dahil (11:00).",
+    "en": "7 broadcasts today, including Bandirmaspor - Gençlerbirliği Ankara (11:00)."
   },
   "matches": [
     {
-      "time": "12:30",
+      "time": "11:00",
       "competition": "Türkischer Pokal",
       "stage": {
         "de": "Sechzehntelfinale",
         "tr": "SechzehntelFinal",
         "en": "SechzehntelFinal"
       },
-      "homeTeam": "Konyaspor",
-      "awayTeam": "Ümraniyespor",
+      "homeTeam": "Bandirmaspor",
+      "awayTeam": "Gençlerbirliği Ankara",
       "channels": [
         "Sportdigital Fussball",
         "blue Sport",
@@ -31,63 +31,101 @@
         "OneFootball"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-22T12:30:00+01:00"
+      "kickoff": "2026-12-23T11:00:00+01:00"
     },
     {
-      "time": "14:30",
+      "time": "13:00",
       "competition": "Türkischer Pokal",
       "stage": {
         "de": "Sechzehntelfinale",
         "tr": "SechzehntelFinal",
         "en": "SechzehntelFinal"
       },
-      "homeTeam": "Kasimpasa SK",
-      "awayTeam": "Malatya Yesilyurtspor",
-      "channels": [
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+ (App)",
-        "Sportdigital+ (Smart TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-22T14:30:00+01:00"
-    },
-    {
-      "time": "16:00",
-      "competition": "Türkischer Pokal",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Adana 01 FK",
-      "awayTeam": "Amed SK",
+      "homeTeam": "Sivasspor",
+      "awayTeam": "Samsunspor",
       "channels": [
         "Sportdigital Fussball",
         "blue Sport",
         "Sportdigital Fussball HD",
         "blue Sport HD",
-        "OneFootball"
+        "Sportdigital.de (Livestream)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-22T16:00:00+01:00"
+      "kickoff": "2026-12-23T13:00:00+01:00"
     },
     {
-      "time": "16:30",
+      "time": "14:00",
       "competition": "Türkischer Pokal",
       "stage": {
         "de": "Sechzehntelfinale",
         "tr": "SechzehntelFinal",
         "en": "SechzehntelFinal"
       },
-      "homeTeam": "Istanbul Basaksehir",
-      "awayTeam": "Bursaspor",
+      "homeTeam": "Erzurumspor Kulubu",
+      "awayTeam": "Antalyaspor Kulübü",
       "channels": [
         "Sportdigital.de (Livestream)",
         "Sportdigital+ (App)",
         "Sportdigital+ (Smart TV)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-22T16:30:00+01:00"
+      "kickoff": "2026-12-23T14:00:00+01:00"
+    },
+    {
+      "time": "15:00",
+      "competition": "Türkischer Pokal",
+      "stage": {
+        "de": "Sechzehntelfinale",
+        "tr": "SechzehntelFinal",
+        "en": "SechzehntelFinal"
+      },
+      "homeTeam": "Fatih Karagümrük SK",
+      "awayTeam": "Çaykur Rizespor",
+      "channels": [
+        "Sportdigital.de (Livestream)",
+        "Sportdigital+ (App)",
+        "Sportdigital+ (Smart TV)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-23T15:00:00+01:00"
+    },
+    {
+      "time": "17:00",
+      "competition": "Saudi Super Cup",
+      "stage": {
+        "de": "Finale",
+        "tr": "Final",
+        "en": "Final"
+      },
+      "homeTeam": "Al-Ahli SFC",
+      "awayTeam": "Al-Nassr FC",
+      "channels": [
+        "Sportdigital Fussball",
+        "blue Sport",
+        "Sportdigital Fussball HD",
+        "blue Sport HD",
+        "Sportdigital.de (Livestream)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-23T17:00:00+01:00"
+    },
+    {
+      "time": "17:00",
+      "competition": "Türkischer Pokal",
+      "stage": {
+        "de": "Sechzehntelfinale",
+        "tr": "SechzehntelFinal",
+        "en": "SechzehntelFinal"
+      },
+      "homeTeam": "Alanyaspor",
+      "awayTeam": "1461 Trabzon",
+      "channels": [
+        "Sportdigital.de (Livestream)",
+        "Sportdigital+ (App)",
+        "Sportdigital+ (Smart TV)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-23T17:00:00+01:00"
     },
     {
       "time": "18:30",
@@ -97,75 +135,17 @@
         "tr": "SechzehntelFinal",
         "en": "SechzehntelFinal"
       },
-      "homeTeam": "Fenerbahçe Istanbul",
-      "awayTeam": "24Erzincanspor",
+      "homeTeam": "Galatasaray Istanbul",
+      "awayTeam": "Musspor",
       "channels": [
         "Sportdigital Fussball",
         "blue Sport",
         "Sportdigital Fussball HD",
         "blue Sport HD",
-        "DAZN"
+        "OneFootball"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-22T18:30:00+01:00"
-    },
-    {
-      "time": "19:45",
-      "competition": "Liga Portugal",
-      "stage": {
-        "de": "15. Spieltag",
-        "tr": "15. Hafta",
-        "en": "Matchday 15"
-      },
-      "homeTeam": "Sporting Braga",
-      "awayTeam": "Academico Viseu",
-      "channels": [
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+ (App)",
-        "Sportdigital+ (Smart TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-22T19:45:00+01:00"
-    },
-    {
-      "time": "21:00",
-      "competition": "Supercoppa (Italien)",
-      "stage": {
-        "de": "Finale",
-        "tr": "Final",
-        "en": "Final"
-      },
-      "homeTeam": "Inter Mailand",
-      "awayTeam": "Lazio Rom",
-      "channels": [
-        "DAZN 1",
-        "DAZN 1 HD",
-        "DAZN",
-        "DAZN (App)",
-        "DAZN (Amazon)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-22T21:00:00+01:00"
-    },
-    {
-      "time": "21:45",
-      "competition": "Liga Portugal",
-      "stage": {
-        "de": "15. Spieltag",
-        "tr": "15. Hafta",
-        "en": "Matchday 15"
-      },
-      "homeTeam": "Sporting Lissabon",
-      "awayTeam": "GD Estoril Praia",
-      "channels": [
-        "Sportdigital Fussball",
-        "Sportdigital Fussball HD",
-        "DAZN",
-        "OneFootball",
-        "Sportdigital.de (Livestream)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-22T21:45:00+01:00"
+      "kickoff": "2026-12-23T18:30:00+01:00"
     }
   ]
 }
