@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T11:54:45.265Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T11:59:42.608Z",
   "source": "https://fussballgucken.info/fussball-heute",
   "languages": [
     "de",
@@ -8,9 +8,9 @@
     "en"
   ],
   "summary": {
-    "de": "7 Übertragungen heute, u.a. Bandirmaspor - Gençlerbirliği Ankara (11:00 Uhr).",
-    "tr": "Bugün 7 yayın, Bandirmaspor - Gençlerbirliği Ankara dahil (11:00).",
-    "en": "7 broadcasts today, including Bandirmaspor - Gençlerbirliği Ankara (11:00)."
+    "de": "5 Übertragungen heute, u.a. Gaziantep FK - Balikesirspor (11:00 Uhr).",
+    "tr": "Bugün 5 yayın, Gaziantep FK - Balikesirspor dahil (11:00).",
+    "en": "5 broadcasts today, including Gaziantep FK - Balikesirspor (11:00)."
   },
   "matches": [
     {
@@ -21,17 +21,15 @@
         "tr": "SechzehntelFinal",
         "en": "SechzehntelFinal"
       },
-      "homeTeam": "Bandirmaspor",
-      "awayTeam": "Gençlerbirliği Ankara",
+      "homeTeam": "Gaziantep FK",
+      "awayTeam": "Balikesirspor",
       "channels": [
-        "Sportdigital Fussball",
-        "blue Sport",
-        "Sportdigital Fussball HD",
-        "blue Sport HD",
-        "OneFootball"
+        "Sportdigital.de (Livestream)",
+        "Sportdigital+ (App)",
+        "Sportdigital+ (Smart TV)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-23T11:00:00+01:00"
+      "kickoff": "2026-12-24T11:00:00+01:00"
     },
     {
       "time": "13:00",
@@ -41,35 +39,15 @@
         "tr": "SechzehntelFinal",
         "en": "SechzehntelFinal"
       },
-      "homeTeam": "Sivasspor",
-      "awayTeam": "Samsunspor",
-      "channels": [
-        "Sportdigital Fussball",
-        "blue Sport",
-        "Sportdigital Fussball HD",
-        "blue Sport HD",
-        "Sportdigital.de (Livestream)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-23T13:00:00+01:00"
-    },
-    {
-      "time": "14:00",
-      "competition": "Türkischer Pokal",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Erzurumspor Kulubu",
-      "awayTeam": "Antalyaspor Kulübü",
+      "homeTeam": "Keciörengücü",
+      "awayTeam": "Kocaelispor",
       "channels": [
         "Sportdigital.de (Livestream)",
         "Sportdigital+ (App)",
         "Sportdigital+ (Smart TV)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-23T14:00:00+01:00"
+      "kickoff": "2026-12-24T13:00:00+01:00"
     },
     {
       "time": "15:00",
@@ -79,35 +57,15 @@
         "tr": "SechzehntelFinal",
         "en": "SechzehntelFinal"
       },
-      "homeTeam": "Fatih Karagümrük SK",
-      "awayTeam": "Çaykur Rizespor",
+      "homeTeam": "Göztepe Izmir",
+      "awayTeam": "Çorum Futbol Kulübü",
       "channels": [
         "Sportdigital.de (Livestream)",
         "Sportdigital+ (App)",
         "Sportdigital+ (Smart TV)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-23T15:00:00+01:00"
-    },
-    {
-      "time": "17:00",
-      "competition": "Saudi Super Cup",
-      "stage": {
-        "de": "Finale",
-        "tr": "Final",
-        "en": "Final"
-      },
-      "homeTeam": "Al-Ahli SFC",
-      "awayTeam": "Al-Nassr FC",
-      "channels": [
-        "Sportdigital Fussball",
-        "blue Sport",
-        "Sportdigital Fussball HD",
-        "blue Sport HD",
-        "Sportdigital.de (Livestream)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-23T17:00:00+01:00"
+      "kickoff": "2026-12-24T15:00:00+01:00"
     },
     {
       "time": "17:00",
@@ -117,15 +75,17 @@
         "tr": "SechzehntelFinal",
         "en": "SechzehntelFinal"
       },
-      "homeTeam": "Alanyaspor",
-      "awayTeam": "1461 Trabzon",
+      "homeTeam": "Trabzonspor Kulübü",
+      "awayTeam": "Sebat Genclik",
       "channels": [
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+ (App)",
-        "Sportdigital+ (Smart TV)"
+        "Sportdigital Fussball",
+        "blue Sport",
+        "Sportdigital Fussball HD",
+        "blue Sport HD",
+        "DAZN"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-23T17:00:00+01:00"
+      "kickoff": "2026-12-24T17:00:00+01:00"
     },
     {
       "time": "18:30",
@@ -135,8 +95,8 @@
         "tr": "SechzehntelFinal",
         "en": "SechzehntelFinal"
       },
-      "homeTeam": "Galatasaray Istanbul",
-      "awayTeam": "Musspor",
+      "homeTeam": "Besiktas Istanbul",
+      "awayTeam": "Eskisehirspor",
       "channels": [
         "Sportdigital Fussball",
         "blue Sport",
@@ -145,7 +105,7 @@
         "OneFootball"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-23T18:30:00+01:00"
+      "kickoff": "2026-12-24T18:30:00+01:00"
     }
   ]
 }
