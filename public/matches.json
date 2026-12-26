@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T11:59:42.608Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T11:20:50.383Z",
   "source": "https://fussballgucken.info/fussball-heute",
   "languages": [
     "de",
@@ -8,104 +8,230 @@
     "en"
   ],
   "summary": {
-    "de": "5 Übertragungen heute, u.a. Gaziantep FK - Balikesirspor (11:00 Uhr).",
-    "tr": "Bugün 5 yayın, Gaziantep FK - Balikesirspor dahil (11:00).",
-    "en": "5 broadcasts today, including Gaziantep FK - Balikesirspor (11:00)."
+    "de": "11 Übertragungen heute, u.a. Aston Villa - Leeds United (13:30 Uhr).",
+    "tr": "Bugün 11 yayın, Aston Villa - Leeds United dahil (13:30).",
+    "en": "11 broadcasts today, including Aston Villa - Leeds United (13:30)."
   },
   "matches": [
     {
-      "time": "11:00",
-      "competition": "Türkischer Pokal",
+      "time": "09:40",
+      "competition": "A-League (Australien)",
       "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
+        "de": "10. Spieltag",
+        "tr": "10. Hafta",
+        "en": "Matchday 10"
       },
-      "homeTeam": "Gaziantep FK",
-      "awayTeam": "Balikesirspor",
-      "channels": [
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+ (App)",
-        "Sportdigital+ (Smart TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-24T11:00:00+01:00"
-    },
-    {
-      "time": "13:00",
-      "competition": "Türkischer Pokal",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Keciörengücü",
-      "awayTeam": "Kocaelispor",
-      "channels": [
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+ (App)",
-        "Sportdigital+ (Smart TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-24T13:00:00+01:00"
-    },
-    {
-      "time": "15:00",
-      "competition": "Türkischer Pokal",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Göztepe Izmir",
-      "awayTeam": "Çorum Futbol Kulübü",
-      "channels": [
-        "Sportdigital.de (Livestream)",
-        "Sportdigital+ (App)",
-        "Sportdigital+ (Smart TV)"
-      ],
-      "isHighlight": false,
-      "kickoff": "2026-12-24T15:00:00+01:00"
-    },
-    {
-      "time": "17:00",
-      "competition": "Türkischer Pokal",
-      "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
-      },
-      "homeTeam": "Trabzonspor Kulübü",
-      "awayTeam": "Sebat Genclik",
+      "homeTeam": "Western Sydney Wanderers",
+      "awayTeam": "Newcastle United Jets",
       "channels": [
         "Sportdigital Fussball",
         "blue Sport",
         "Sportdigital Fussball HD",
         "blue Sport HD",
-        "DAZN"
+        "Sportdigital.de (Livestream)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-24T17:00:00+01:00"
+      "kickoff": "2026-12-26T09:40:00+01:00"
+    },
+    {
+      "time": "13:30",
+      "competition": "Jupiler Pro League (Belgien)",
+      "stage": {
+        "de": "16. Spieltag",
+        "tr": "16. Hafta",
+        "en": "Matchday 16"
+      },
+      "homeTeam": "Club Brügge",
+      "awayTeam": "Sporting Charleroi",
+      "channels": [
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)",
+        "DAZN (Android TV)",
+        "DAZN (Apple TV)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-26T13:30:00+01:00"
+    },
+    {
+      "time": "13:30",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Leeds United",
+      "channels": [
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Canal+ (via Blue Sport)",
+        "Sky Sport Premier League HD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-26T13:30:00+01:00"
+    },
+    {
+      "time": "16:00",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "Tottenham Hotspur",
+      "awayTeam": "AFC Bournemouth",
+      "channels": [
+        "Sky Sport 1",
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Canal+ (via Blue Sport)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-26T16:00:00+01:00"
+    },
+    {
+      "time": "16:00",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Brentford FC",
+      "channels": [
+        "Sky Sport 3",
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Sky Sport 3 HD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-26T16:00:00+01:00"
+    },
+    {
+      "time": "16:00",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "FC Fulham",
+      "awayTeam": "Brighton and Hove Albion",
+      "channels": [
+        "Sky Sport Mix",
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Sky Sport Mix HD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-26T16:00:00+01:00"
+    },
+    {
+      "time": "16:00",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "FC Everton",
+      "awayTeam": "AFC Sunderland",
+      "channels": [
+        "Sky Sport 2",
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Sky Sport 2 HD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-26T16:00:00+01:00"
+    },
+    {
+      "time": "17:15",
+      "competition": "Serie B (Italien)",
+      "stage": {
+        "de": "19. Spieltag",
+        "tr": "19. Hafta",
+        "en": "Matchday 19"
+      },
+      "homeTeam": "US Avellino 1912",
+      "awayTeam": "SS Juve Stabia",
+      "channels": [
+        "OneFootball",
+        "OneFootball (App)",
+        "OneFootball TV (Amazon FireTV)",
+        "OneFootball TV (Android/Google TV)",
+        "OneFootball TV (Apple TV)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2026-12-26T17:15:00+01:00"
     },
     {
       "time": "18:30",
-      "competition": "Türkischer Pokal",
+      "competition": "Premier League (England)",
       "stage": {
-        "de": "Sechzehntelfinale",
-        "tr": "SechzehntelFinal",
-        "en": "SechzehntelFinal"
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
       },
-      "homeTeam": "Besiktas Istanbul",
-      "awayTeam": "Eskisehirspor",
+      "homeTeam": "Hull City AFC",
+      "awayTeam": "FC Liverpool",
+      "channels": [
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Canal+ (via Blue Sport)",
+        "Sky Sport Premier League HD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-26T18:30:00+01:00"
+    },
+    {
+      "time": "18:45",
+      "competition": "Scottish Premiership",
+      "stage": {
+        "de": "20. Spieltag",
+        "tr": "20. Hafta",
+        "en": "Matchday 20"
+      },
+      "homeTeam": "Kilmarnock FC",
+      "awayTeam": "Glasgow Rangers",
       "channels": [
         "Sportdigital Fussball",
         "blue Sport",
         "Sportdigital Fussball HD",
         "blue Sport HD",
-        "OneFootball"
+        "Sportdigital.de (Livestream)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-24T18:30:00+01:00"
+      "kickoff": "2026-12-26T18:45:00+01:00"
+    },
+    {
+      "time": "21:00",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "Newcastle United",
+      "awayTeam": "Manchester City",
+      "channels": [
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Canal+ (via Blue Sport)",
+        "Sky Sport Premier League HD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-26T21:00:00+01:00"
     }
   ]
 }
