@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T13:46:19.122Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T13:11:34.195Z",
   "source": "https://fussballgucken.info/fussball-heute",
   "languages": [
     "de",
@@ -8,9 +8,9 @@
     "en"
   ],
   "summary": {
-    "de": "3 Übertragungen heute, u.a. Sydney FC - Macarthur FC (09:00 Uhr).",
-    "tr": "Bugün 3 yayın, Sydney FC - Macarthur FC dahil (09:00).",
-    "en": "3 broadcasts today, including Sydney FC - Macarthur FC (09:00)."
+    "de": "5 Übertragungen heute, u.a. Tottenham Hotspur - Brighton and Hove Albion (20:30 Uhr).",
+    "tr": "Bugün 5 yayın, Tottenham Hotspur - Brighton and Hove Albion dahil (20:30).",
+    "en": "5 broadcasts today, including Tottenham Hotspur - Brighton and Hove Albion (20:30)."
   },
   "matches": [
     {
@@ -21,8 +21,8 @@
         "tr": "09. Hafta",
         "en": "Matchday 09"
       },
-      "homeTeam": "Sydney FC",
-      "awayTeam": "Macarthur FC",
+      "homeTeam": "Melbourne Victory",
+      "awayTeam": "Wellington Phoenix",
       "channels": [
         "Sportdigital Fussball",
         "blue Sport",
@@ -31,27 +31,67 @@
         "Sportdigital.de (Livestream)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-28T09:00:00+01:00"
+      "kickoff": "2026-12-29T09:00:00+01:00"
     },
     {
-      "time": "19:00",
-      "competition": "Liga Portugal",
+      "time": "20:30",
+      "competition": "Premier League (England)",
       "stage": {
-        "de": "16. Spieltag",
-        "tr": "16. Hafta",
-        "en": "Matchday 16"
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
       },
-      "homeTeam": "Maritimo Funchal",
-      "awayTeam": "Sporting Braga",
+      "homeTeam": "Tottenham Hotspur",
+      "awayTeam": "Brighton and Hove Albion",
       "channels": [
-        "Sportdigital Fussball",
-        "blue Sport",
-        "Sportdigital Fussball HD",
-        "blue Sport HD",
-        "Sportdigital.de (Livestream)"
+        "Sky Sport Mix",
+        "Sky Sport Mix HD",
+        "Sky Go",
+        "WOW",
+        "WOW (Austria)"
       ],
-      "isHighlight": false,
-      "kickoff": "2026-12-28T19:00:00+01:00"
+      "isHighlight": true,
+      "kickoff": "2026-12-29T20:30:00+01:00"
+    },
+    {
+      "time": "20:30",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
+      },
+      "homeTeam": "Hull City AFC",
+      "awayTeam": "Leeds United",
+      "channels": [
+        "Sky Sport 1",
+        "Sky Sport 1 HD",
+        "Sky Go",
+        "WOW",
+        "WOW (Austria)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-29T20:30:00+01:00"
+    },
+    {
+      "time": "21:15",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
+      },
+      "homeTeam": "FC Everton",
+      "awayTeam": "Manchester City",
+      "channels": [
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Canal+ (via Blue Sport)",
+        "Sky Sport Premier League HD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2026-12-29T21:15:00+01:00"
     },
     {
       "time": "21:45",
@@ -61,17 +101,17 @@
         "tr": "16. Hafta",
         "en": "Matchday 16"
       },
-      "homeTeam": "FC Porto",
-      "awayTeam": "CD Nacional Funchal",
+      "homeTeam": "Benfica Lissabon",
+      "awayTeam": "Sporting Lissabon",
       "channels": [
         "Sportdigital Fussball",
         "blue Sport",
         "Sportdigital Fussball HD",
         "blue Sport HD",
-        "OneFootball"
+        "DAZN"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-28T21:45:00+01:00"
+      "kickoff": "2026-12-29T21:45:00+01:00"
     }
   ]
 }
