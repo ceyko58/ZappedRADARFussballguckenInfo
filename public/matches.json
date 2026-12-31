@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T12:24:32.597Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T12:47:02.619Z",
   "source": "https://fussballgucken.info/fussball-heute",
   "languages": [
     "de",
@@ -8,21 +8,21 @@
     "en"
   ],
   "summary": {
-    "de": "9 Übertragungen heute, u.a. Newcastle United - Nottingham Forest (20:30 Uhr).",
-    "tr": "Bugün 9 yayın, Newcastle United - Nottingham Forest dahil (20:30).",
-    "en": "9 broadcasts today, including Newcastle United - Nottingham Forest (20:30)."
+    "de": "2 Übertragungen heute, u.a. Central Coast Mariners - Melbourne City FC (09:00 Uhr).",
+    "tr": "Bugün 2 yayın, Central Coast Mariners - Melbourne City FC dahil (09:00).",
+    "en": "2 broadcasts today, including Central Coast Mariners - Melbourne City FC (09:00)."
   },
   "matches": [
     {
-      "time": "09:40",
+      "time": "09:00",
       "competition": "A-League (Australien)",
       "stage": {
         "de": "09. Spieltag",
         "tr": "09. Hafta",
         "en": "Matchday 09"
       },
-      "homeTeam": "Brisbane Roar",
-      "awayTeam": "Perth Glory FC",
+      "homeTeam": "Central Coast Mariners",
+      "awayTeam": "Melbourne City FC",
       "channels": [
         "Sportdigital Fussball",
         "blue Sport",
@@ -31,167 +31,27 @@
         "OneFootball"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-30T09:40:00+01:00"
+      "kickoff": "2026-12-31T09:00:00+01:00"
     },
     {
-      "time": "20:30",
-      "competition": "Premier League (England)",
+      "time": "18:00",
+      "competition": "Saudi Professional League",
       "stage": {
-        "de": "18. Spieltag",
-        "tr": "18. Hafta",
-        "en": "Matchday 18"
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
       },
-      "homeTeam": "Newcastle United",
-      "awayTeam": "Nottingham Forest",
+      "homeTeam": "Al-Ittihad",
+      "awayTeam": "Al-Taawoun FC",
       "channels": [
-        "Sky Sport 3",
-        "Sky Sport Premier League",
-        "Sky Sport Top Event",
-        "Sky Sport Austria 1",
-        "Canal+ (via Blue Sport)"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-30T20:30:00+01:00"
-    },
-    {
-      "time": "20:30",
-      "competition": "Premier League (England)",
-      "stage": {
-        "de": "18. Spieltag",
-        "tr": "18. Hafta",
-        "en": "Matchday 18"
-      },
-      "homeTeam": "Manchester United",
-      "awayTeam": "AFC Sunderland",
-      "channels": [
-        "Sky Sport 2",
-        "Sky Sport Premier League",
-        "Sky Sport Top Event",
-        "Canal+ (via Blue Sport)",
-        "Sky Sport 2 HD"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-30T20:30:00+01:00"
-    },
-    {
-      "time": "20:30",
-      "competition": "Premier League (England)",
-      "stage": {
-        "de": "18. Spieltag",
-        "tr": "18. Hafta",
-        "en": "Matchday 18"
-      },
-      "homeTeam": "FC Fulham",
-      "awayTeam": "FC Arsenal",
-      "channels": [
-        "Sky Sport 1",
-        "Sky Sport Premier League",
-        "Sky Sport Top Event",
-        "Canal+ (via Blue Sport)",
-        "Sky Sport 1 HD"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-30T20:30:00+01:00"
-    },
-    {
-      "time": "20:30",
-      "competition": "Premier League (England)",
-      "stage": {
-        "de": "18. Spieltag",
-        "tr": "18. Hafta",
-        "en": "Matchday 18"
-      },
-      "homeTeam": "Crystal Palace",
-      "awayTeam": "AFC Bournemouth",
-      "channels": [
-        "Sky Sport 4",
-        "Sky Sport Premier League",
-        "Sky Sport Top Event",
-        "Canal+ (via Blue Sport)",
-        "Sky Sport 4 HD"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-30T20:30:00+01:00"
-    },
-    {
-      "time": "20:30",
-      "competition": "Premier League (England)",
-      "stage": {
-        "de": "18. Spieltag",
-        "tr": "18. Hafta",
-        "en": "Matchday 18"
-      },
-      "homeTeam": "Coventry City",
-      "awayTeam": "Brentford FC",
-      "channels": [
-        "Sky Sport 5",
-        "Sky Sport Premier League",
-        "Sky Sport Top Event",
-        "Canal+ (via Blue Sport)",
-        "Sky Sport 5 HD"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-30T20:30:00+01:00"
-    },
-    {
-      "time": "20:45",
-      "competition": "Scottish Premiership",
-      "stage": {
-        "de": "21. Spieltag",
-        "tr": "21. Hafta",
-        "en": "Matchday 21"
-      },
-      "homeTeam": "Dundee United FC",
-      "awayTeam": "Celtic Glasgow",
-      "channels": [
-        "Sportdigital Fussball",
-        "blue Sport",
-        "Sportdigital Fussball HD",
-        "blue Sport HD",
-        "OneFootball"
+        "DAZN 1",
+        "DAZN 1 HD",
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)"
       ],
       "isHighlight": false,
-      "kickoff": "2026-12-30T20:45:00+01:00"
-    },
-    {
-      "time": "21:15",
-      "competition": "Premier League (England)",
-      "stage": {
-        "de": "18. Spieltag",
-        "tr": "18. Hafta",
-        "en": "Matchday 18"
-      },
-      "homeTeam": "Ipswich Town",
-      "awayTeam": "FC Chelsea",
-      "channels": [
-        "Sky Sport 7",
-        "Sky Sport 7 HD",
-        "Sky Go",
-        "WOW",
-        "Sky (Schweiz)"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-30T21:15:00+01:00"
-    },
-    {
-      "time": "21:15",
-      "competition": "Premier League (England)",
-      "stage": {
-        "de": "18. Spieltag",
-        "tr": "18. Hafta",
-        "en": "Matchday 18"
-      },
-      "homeTeam": "Aston Villa",
-      "awayTeam": "FC Liverpool",
-      "channels": [
-        "Sky Sport 6",
-        "Sky Sport 6 HD",
-        "Sky Sport UHD",
-        "Sky Go",
-        "WOW"
-      ],
-      "isHighlight": true,
-      "kickoff": "2026-12-30T21:15:00+01:00"
+      "kickoff": "2026-12-31T18:00:00+01:00"
     }
   ]
 }
