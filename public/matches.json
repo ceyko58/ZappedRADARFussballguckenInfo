@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T13:17:10.437Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T11:49:52.133Z",
   "source": "https://fussballgucken.info/fussball-heute",
   "languages": [
     "de",
@@ -8,41 +8,21 @@
     "en"
   ],
   "summary": {
-    "de": "6 Übertragungen heute, u.a. Leeds United - FC Everton (21:00 Uhr).",
-    "tr": "Bugün 6 yayın, Leeds United - FC Everton dahil (21:00).",
-    "en": "6 broadcasts today, including Leeds United - FC Everton (21:00)."
+    "de": "26 Übertragungen heute, u.a. Cagliari Calcio - CFC Genua (12:30 Uhr).",
+    "tr": "Bugün 26 yayın, Cagliari Calcio - CFC Genua dahil (12:30).",
+    "en": "26 broadcasts today, including Cagliari Calcio - CFC Genua (12:30)."
   },
   "matches": [
     {
-      "time": "13:30",
-      "competition": "EFL Championship (England)",
+      "time": "09:40",
+      "competition": "A-League (Australien)",
       "stage": {
-        "de": "25. Spieltag",
-        "tr": "25. Hafta",
-        "en": "Matchday 25"
+        "de": "10. Spieltag",
+        "tr": "10. Hafta",
+        "en": "Matchday 10"
       },
-      "homeTeam": "FC Millwall",
-      "awayTeam": "Wolverhampton Wanderers",
-      "channels": [
-        "Sky Sport Premier League",
-        "Sky Sport Top Event",
-        "Sky Sport Premier League HD",
-        "Sky Sport Top Event HD",
-        "Sky Go"
-      ],
-      "isHighlight": false,
-      "kickoff": "2027-01-01T13:30:00+01:00"
-    },
-    {
-      "time": "15:00",
-      "competition": "Saudi Professional League",
-      "stage": {
-        "de": "17. Spieltag",
-        "tr": "17. Hafta",
-        "en": "Matchday 17"
-      },
-      "homeTeam": "Neom SC",
-      "awayTeam": "Al-Ahli SFC",
+      "homeTeam": "Sydney FC",
+      "awayTeam": "Brisbane Roar",
       "channels": [
         "Sportdigital Fussball",
         "blue Sport",
@@ -51,27 +31,267 @@
         "OneFootball"
       ],
       "isHighlight": false,
-      "kickoff": "2027-01-01T15:00:00+01:00"
+      "kickoff": "2027-01-02T09:40:00+01:00"
+    },
+    {
+      "time": "12:30",
+      "competition": "Serie A (Italien)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "Cagliari Calcio",
+      "awayTeam": "CFC Genua",
+      "channels": [
+        "DAZN 2",
+        "DAZN 2 HD",
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T12:30:00+01:00"
+    },
+    {
+      "time": "13:30",
+      "competition": "Scottish Premiership",
+      "stage": {
+        "de": "22. Spieltag",
+        "tr": "22. Hafta",
+        "en": "Matchday 22"
+      },
+      "homeTeam": "Dundee FC",
+      "awayTeam": "Dundee United FC",
+      "channels": [
+        "Sportdigital Fussball",
+        "blue Sport",
+        "Sportdigital Fussball HD",
+        "blue Sport HD",
+        "DAZN"
+      ],
+      "isHighlight": false,
+      "kickoff": "2027-01-02T13:30:00+01:00"
+    },
+    {
+      "time": "13:30",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "19. Spieltag",
+        "tr": "19. Hafta",
+        "en": "Matchday 19"
+      },
+      "homeTeam": "Brighton and Hove Albion",
+      "awayTeam": "Manchester United",
+      "channels": [
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Canal+ (via Blue Sport)",
+        "Sky Sport Top Event HD",
+        "Sky Sport UHD"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T13:30:00+01:00"
+    },
+    {
+      "time": "14:00",
+      "competition": "La Liga (Spanien)",
+      "stage": {
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
+      },
+      "homeTeam": "Rayo Vallecano",
+      "awayTeam": "Atletico Madrid",
+      "channels": [
+        "DAZN 1",
+        "DAZN 1 HD",
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T14:00:00+01:00"
+    },
+    {
+      "time": "15:00",
+      "competition": "Serie A (Italien)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "FC Turin",
+      "awayTeam": "Venedig FC",
+      "channels": [
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)",
+        "DAZN (Android TV)",
+        "DAZN (Apple TV)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T15:00:00+01:00"
+    },
+    {
+      "time": "15:00",
+      "competition": "Serie A (Italien)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "AC Florenz",
+      "awayTeam": "Lazio Rom",
+      "channels": [
+        "DAZN 2",
+        "DAZN 2 HD",
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T15:00:00+01:00"
     },
     {
       "time": "16:00",
-      "competition": "EFL Championship (England)",
+      "competition": "Premier League (England)",
       "stage": {
-        "de": "25. Spieltag",
-        "tr": "25. Hafta",
-        "en": "Matchday 25"
+        "de": "19. Spieltag",
+        "tr": "19. Hafta",
+        "en": "Matchday 19"
       },
-      "homeTeam": "Wrexham A.F.C.",
-      "awayTeam": "Bolton Wanderers",
+      "homeTeam": "AFC Sunderland",
+      "awayTeam": "Hull City AFC",
       "channels": [
+        "Sky Sport 4",
         "Sky Sport Premier League",
         "Sky Sport Top Event",
-        "Sky Sport Premier League HD",
-        "Sky Sport Top Event HD",
-        "Sky Go"
+        "Sky Sport Austria 1",
+        "Canal+ (via Blue Sport)"
       ],
-      "isHighlight": false,
-      "kickoff": "2027-01-01T16:00:00+01:00"
+      "isHighlight": true,
+      "kickoff": "2027-01-02T16:00:00+01:00"
+    },
+    {
+      "time": "16:00",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "19. Spieltag",
+        "tr": "19. Hafta",
+        "en": "Matchday 19"
+      },
+      "homeTeam": "Nottingham Forest",
+      "awayTeam": "FC Fulham",
+      "channels": [
+        "Sky Sport 2",
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Canal+ (via Blue Sport)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T16:00:00+01:00"
+    },
+    {
+      "time": "16:00",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "19. Spieltag",
+        "tr": "19. Hafta",
+        "en": "Matchday 19"
+      },
+      "homeTeam": "FC Liverpool",
+      "awayTeam": "Coventry City",
+      "channels": [
+        "Sky Sport Mix",
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Canal+ (via Blue Sport)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T16:00:00+01:00"
+    },
+    {
+      "time": "16:00",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "19. Spieltag",
+        "tr": "19. Hafta",
+        "en": "Matchday 19"
+      },
+      "homeTeam": "Brentford FC",
+      "awayTeam": "Crystal Palace",
+      "channels": [
+        "Sky Sport 3",
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Canal+ (via Blue Sport)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T16:00:00+01:00"
+    },
+    {
+      "time": "16:00",
+      "competition": "Premier League (England)",
+      "stage": {
+        "de": "19. Spieltag",
+        "tr": "19. Hafta",
+        "en": "Matchday 19"
+      },
+      "homeTeam": "FC Arsenal",
+      "awayTeam": "Ipswich Town",
+      "channels": [
+        "Sky Sport 1",
+        "Sky Sport Premier League",
+        "Sky Sport Top Event",
+        "Sky Sport Austria 1",
+        "Canal+ (via Blue Sport)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T16:00:00+01:00"
+    },
+    {
+      "time": "16:15",
+      "competition": "La Liga (Spanien)",
+      "stage": {
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
+      },
+      "homeTeam": "UD Levante",
+      "awayTeam": "FC Valencia",
+      "channels": [
+        "DAZN 1",
+        "DAZN 1 HD",
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T16:15:00+01:00"
+    },
+    {
+      "time": "17:00",
+      "competition": "Ligue 1 (Frankreich)",
+      "stage": {
+        "de": "15. Spieltag",
+        "tr": "15. Hafta",
+        "en": "Matchday 15"
+      },
+      "homeTeam": "Stade Brest",
+      "awayTeam": "Olympique Marseille",
+      "channels": [
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)",
+        "DAZN (Android TV)",
+        "DAZN (Apple TV)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T17:00:00+01:00"
     },
     {
       "time": "17:30",
@@ -81,48 +301,66 @@
         "tr": "17. Hafta",
         "en": "Matchday 17"
       },
-      "homeTeam": "Al-Nassr FC",
-      "awayTeam": "Al-Hilal Riad",
+      "homeTeam": "Al-Qadisiya FC",
+      "awayTeam": "Al-Khaleej",
       "channels": [
-        "DAZN 1",
         "Sportdigital Fussball",
         "blue Sport",
-        "DAZN 1 HD",
-        "Sportdigital Fussball HD"
+        "Sportdigital Fussball HD",
+        "blue Sport HD",
+        "DAZN"
       ],
       "isHighlight": false,
-      "kickoff": "2027-01-01T17:30:00+01:00"
+      "kickoff": "2027-01-02T17:30:00+01:00"
+    },
+    {
+      "time": "17:30",
+      "competition": "Serie C (Italien)",
+      "stage": {
+        "de": "20. Spieltag",
+        "tr": "20. Hafta",
+        "en": "Matchday 20"
+      },
+      "homeTeam": "Savoia 1908",
+      "awayTeam": "AZ Picerno",
+      "channels": [
+        "Rai Sport",
+        "Rai Sport (Livestream)",
+        "RaiPlay (App)"
+      ],
+      "isHighlight": false,
+      "kickoff": "2027-01-02T17:30:00+01:00"
+    },
+    {
+      "time": "18:00",
+      "competition": "Serie A (Italien)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "AS Rom",
+      "awayTeam": "Frosinone Calcio",
+      "channels": [
+        "DAZN 2",
+        "DAZN 2 HD",
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T18:00:00+01:00"
     },
     {
       "time": "18:30",
-      "competition": "EFL Championship (England)",
-      "stage": {
-        "de": "25. Spieltag",
-        "tr": "25. Hafta",
-        "en": "Matchday 25"
-      },
-      "homeTeam": "FC Burnley",
-      "awayTeam": "Sheffield United",
-      "channels": [
-        "Sky Sport Premier League",
-        "Sky Sport Top Event",
-        "Sky Sport Premier League HD",
-        "Sky Sport Top Event HD",
-        "Sky Go"
-      ],
-      "isHighlight": false,
-      "kickoff": "2027-01-01T18:30:00+01:00"
-    },
-    {
-      "time": "21:00",
       "competition": "Premier League (England)",
       "stage": {
         "de": "19. Spieltag",
         "tr": "19. Hafta",
         "en": "Matchday 19"
       },
-      "homeTeam": "Leeds United",
-      "awayTeam": "FC Everton",
+      "homeTeam": "AFC Bournemouth",
+      "awayTeam": "Aston Villa",
       "channels": [
         "Sky Sport Premier League",
         "Sky Sport Top Event",
@@ -131,7 +369,167 @@
         "Sky Sport Premier League HD"
       ],
       "isHighlight": true,
-      "kickoff": "2027-01-01T21:00:00+01:00"
+      "kickoff": "2027-01-02T18:30:00+01:00"
+    },
+    {
+      "time": "18:30",
+      "competition": "La Liga (Spanien)",
+      "stage": {
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
+      },
+      "homeTeam": "Real Sociedad",
+      "awayTeam": "CA Osasuna",
+      "channels": [
+        "DAZN 1",
+        "DAZN 1 HD",
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T18:30:00+01:00"
+    },
+    {
+      "time": "20:45",
+      "competition": "Serie A (Italien)",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "AC Monza",
+      "awayTeam": "AC Mailand",
+      "channels": [
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)",
+        "DAZN (Android TV)",
+        "DAZN (Apple TV)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T20:45:00+01:00"
+    },
+    {
+      "time": "21:00",
+      "competition": "Ligue 1 (Frankreich)",
+      "stage": {
+        "de": "15. Spieltag",
+        "tr": "15. Hafta",
+        "en": "Matchday 15"
+      },
+      "homeTeam": "ES Troyes AC",
+      "awayTeam": "Stade Rennes",
+      "channels": [
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)",
+        "DAZN (Android TV)",
+        "DAZN (Apple TV)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T21:00:00+01:00"
+    },
+    {
+      "time": "21:00",
+      "competition": "Ligue 1 (Frankreich)",
+      "stage": {
+        "de": "15. Spieltag",
+        "tr": "15. Hafta",
+        "en": "Matchday 15"
+      },
+      "homeTeam": "FC Toulouse",
+      "awayTeam": "SCO Angers",
+      "channels": [
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)",
+        "DAZN (Android TV)",
+        "DAZN (Apple TV)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T21:00:00+01:00"
+    },
+    {
+      "time": "21:00",
+      "competition": "Ligue 1 (Frankreich)",
+      "stage": {
+        "de": "15. Spieltag",
+        "tr": "15. Hafta",
+        "en": "Matchday 15"
+      },
+      "homeTeam": "AS Monaco",
+      "awayTeam": "O.G.C. Nizza",
+      "channels": [
+        "TV5 Monde Europe",
+        "DAZN",
+        "TV5 Monde Europe (Livestream)",
+        "DAZN (App)",
+        "DAZN (Amazon)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T21:00:00+01:00"
+    },
+    {
+      "time": "21:00",
+      "competition": "Ligue 1 (Frankreich)",
+      "stage": {
+        "de": "15. Spieltag",
+        "tr": "15. Hafta",
+        "en": "Matchday 15"
+      },
+      "homeTeam": "FC Lorient",
+      "awayTeam": "AJ Auxerre",
+      "channels": [
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)",
+        "DAZN (Android TV)",
+        "DAZN (Apple TV)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T21:00:00+01:00"
+    },
+    {
+      "time": "21:00",
+      "competition": "La Liga (Spanien)",
+      "stage": {
+        "de": "18. Spieltag",
+        "tr": "18. Hafta",
+        "en": "Matchday 18"
+      },
+      "homeTeam": "Espanyol Barcelona",
+      "awayTeam": "FC Barcelona",
+      "channels": [
+        "DAZN 1",
+        "DAZN 1 HD",
+        "DAZN",
+        "DAZN (App)",
+        "DAZN (Amazon)"
+      ],
+      "isHighlight": true,
+      "kickoff": "2027-01-02T21:00:00+01:00"
+    },
+    {
+      "time": "21:30",
+      "competition": "Liga Portugal",
+      "stage": {
+        "de": "17. Spieltag",
+        "tr": "17. Hafta",
+        "en": "Matchday 17"
+      },
+      "homeTeam": "Sporting Lissabon",
+      "awayTeam": "CD Santa Clara",
+      "channels": [
+        "Sportdigital Fussball",
+        "blue Sport",
+        "Sportdigital Fussball HD",
+        "blue Sport HD",
+        "OneFootball"
+      ],
+      "isHighlight": false,
+      "kickoff": "2027-01-02T21:30:00+01:00"
     }
   ]
 }
